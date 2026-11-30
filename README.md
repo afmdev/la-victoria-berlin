@@ -1,6 +1,6 @@
 # La Victoria Berlin
 
-Website of **La Victoria**, a Peruvian street food restaurant at Markthalle Pfefferberg, Prenzlauer Berg — Schönhauser Allee 176, 10119 Berlin.
+Website of **La Victoria**, a Peruvian street food restaurant at Markthalle Pfefferberg, Prenzlauer Berg — Schönhauser Allee 176c, 10119 Berlin.
 
 Live: **[www.lavictoria.berlin](https://www.lavictoria.berlin)**
 

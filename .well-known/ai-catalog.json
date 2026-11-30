@@ -9,7 +9,7 @@
     {
       "identifier": "urn:air:lavictoria.berlin:knowledge:llms-txt",
       "displayName": "La Victoria Berlin — restaurant facts, menu and opening hours",
-      "type": "text/markdown",
+      "type": "text/plain",
       "url": "https://www.lavictoria.berlin/llms.txt",
       "description": "Machine-readable summary of La Victoria, a Peruvian street food restaurant at Markthalle Pfefferberg in Berlin Prenzlauer Berg: address, opening hours, dishes, allergen policy and links to every language version of the site.",
       "representativeQueries": [

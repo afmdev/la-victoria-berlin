@@ -1,3 +1,10 @@
+# security headers for every response (no includeSubDomains: other subdomains may not be on HTTPS)
+/*
+  Strict-Transport-Security: max-age=31536000
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+
 /assets/*
   Cache-Control: public, max-age=31536000, immutable
 

@@ -155,6 +155,16 @@
       }
       .hero-cta:hover { transform: scale(1.04); }
       .hero-cta:active { transform: scale(0.97); }
+      .hero-wrapper + .hero-wrapper { margin-top: 1rem; } /* tagline + CTA sit right under the H1 rule */
+      @media (max-width: 600px) {
+        .hero-sub { letter-spacing: 0.2em; } /* 0.4em wrapped the H1 to 4 lines at 375px */
+      }
+
+      /* ── Tap targets ≥ 44px without moving the layout: invisible hit areas ── */
+      .nav-links a { padding-block: 14px; }
+      .nav-hamburger::before { content: ''; position: absolute; inset: -13px -9px; }
+      .footer-legal a { position: relative; }
+      .footer-legal a::after { content: ''; position: absolute; inset: -14px -4px; }
 
 
             /* ── Lifestyle hard-cut (1 imagen cada 2s, sin fade) ────── */
