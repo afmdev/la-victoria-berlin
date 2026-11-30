@@ -36,9 +36,9 @@
     '  </p>',
 
     '  <nav class="footer-legal" aria-label="Rechtliches">',
-    '    <a href="impressum">Impressum</a>',
+    '    <a href="/impressum">Impressum</a>',
     '    <span aria-hidden="true">·</span>',
-    '    <a href="datenschutz">Datenschutz</a>',
+    '    <a href="/datenschutz">Datenschutz</a>',
     '  </nav>',
 
     '  <div class="footer-bottom">',

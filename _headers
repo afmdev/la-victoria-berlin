@@ -11,3 +11,19 @@
 # lets re-optimized images at the same path self-heal at the edge within 7d
 /assets/images/*
   Cache-Control: public, max-age=604800
+
+# dev/source files that get deployed but must never be indexed
+/animations/*
+  X-Robots-Tag: noindex, nofollow
+
+/data/*
+  X-Robots-Tag: noindex, nofollow
+
+/scripts/tools/*
+  X-Robots-Tag: noindex, nofollow
+
+/README.md
+  X-Robots-Tag: noindex, nofollow
+
+/biome.json
+  X-Robots-Tag: noindex, nofollow

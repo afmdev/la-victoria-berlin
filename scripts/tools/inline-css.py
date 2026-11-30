@@ -32,7 +32,7 @@ assert "calc(100svh - var(--nav-h))" in minify_css(".x{h:calc(100svh - var(--nav
 CSS = minify_css((ROOT / "styles/site.css").read_text())
 
 FILES = [
-    "index.html", "impressum.html", "datenschutz.html",
+    "index.html", "impressum.html", "datenschutz.html", "404.html",
     "de/index.html", "de/menu.html",
     "en/index.html", "en/menu.html",
     "es/index.html", "es/menu.html",
@@ -50,7 +50,9 @@ replacement = f"<style data-inline-css>{CSS}</style>"
 for rel in FILES:
     p = ROOT / rel
     text = p.read_text()
-    new = pattern.sub(lambda _m: replacement, text)
+    # 404.html is served at any depth -> relative ../assets would break; use root-absolute
+    rep = replacement.replace("url('../assets/", "url('/assets/") if rel == "404.html" else replacement
+    new = pattern.sub(lambda _m: rep, text)
     if new != text:
         p.write_text(new)
         print(f"✓ {rel}")

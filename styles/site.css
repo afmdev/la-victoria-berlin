@@ -260,6 +260,12 @@
         line-height: 1.4; margin-bottom: 1rem;
         text-align: center; word-break: break-word;
       }
+      .dish-more {
+        font-family: 'Barlow Condensed', sans-serif; font-weight: 700;
+        letter-spacing: 0.05em; text-transform: uppercase;
+        color: var(--black); text-decoration: underline; text-underline-offset: 3px;
+      }
+      .dish-more:hover { opacity: 0.65; }
 
       .allergens {
         font-size: 1rem; color: var(--black); opacity: 0.7;
