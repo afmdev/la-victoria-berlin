@@ -155,6 +155,8 @@
       }
       .hero-cta:hover { transform: scale(1.04); }
       .hero-cta:active { transform: scale(0.97); }
+      .hero-sub { text-wrap: balance; }
+      .hero-sub-l2 { display: block; } /* H1 splits at the dash: keyword line / place line */
       .hero-wrapper + .hero-wrapper { margin-top: 1rem; } /* tagline + CTA sit right under the H1 rule */
       @media (max-width: 600px) {
         .hero-sub { letter-spacing: 0.2em; } /* 0.4em wrapped the H1 to 4 lines at 375px */
