@@ -273,8 +273,6 @@
         letter-spacing: 0.25em; text-transform: uppercase; font-size: var(--fs-body-sm);
       }
       .ab-reels .ab-video { width: 100%; }
-      .ab-reels-credit { margin-top: clamp(1.5rem, 4vw, 2.5rem); font-family: 'Barlow', sans-serif; font-size: var(--fs-body-sm); color: rgba(255,255,255,0.6); }
-      .ab-reels-credit a { color: var(--yellow); text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
       @media (max-width: 600px) { .ab-reels-grid { grid-template-columns: minmax(0, 320px); } }
       .ab-quote { background: var(--orange); color: var(--black); text-align: center; padding: clamp(2.5rem, 6vw, 4.5rem) 1.5rem 0; }
       .ab-quote blockquote {

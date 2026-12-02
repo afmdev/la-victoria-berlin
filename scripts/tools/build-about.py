@@ -156,7 +156,6 @@ def build(lang):
       <div class="ab-reels-grid">
 {reels}
       </div>
-      <p class="ab-reels-credit">{esc(d["reels_credit"])} · <a href="{REELS[0][3]}" target="_blank" rel="nofollow noopener">{esc(d["reels_link"])}</a></p>
     </section>
 
     <section class="ab-quote">
