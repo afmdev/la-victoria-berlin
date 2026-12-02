@@ -88,7 +88,6 @@ def build(lang):
     # the menu page hides its own link in the mobile menu (de has a comment there) → add it back
     t = sub1(r'(?:\n\s*<!--[^\n]*-->)?\n(\s*)(<a href="\./#story" class="mobile-menu-link">)',
              lambda m: f'\n{m.group(1)}<a href="menu" class="mobile-menu-link">{d["menu_label"]}</a>\n{m.group(1)}{m.group(2)}', t)
-    t = sub1(r'\n\s*<a href="faq" class="mobile-menu-link">[^\n]*', "", t)   # no self-link in the mobile menu
     t = sub1(r'(<li><a href="\.\./[a-z]{2}/)menu(")', r"\1faq\2", t, count=0)
 
     # ── main ───────────────────────────────────────────────────────────

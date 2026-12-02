@@ -18,6 +18,10 @@ LANGS = ["de", "en", "es", "fr", "it"]
 BASE = "https://www.lavictoria.berlin"
 IMG = "hugo-michi-la-victoria-berlin"
 VID = "angelo-cevichero-la-victoria-berlin"
+REELS = [  # (file stem, json title key, ISO duration, Instagram source)
+    ("hugo-michi-gruender-la-victoria-berlin", "reel1_title", "PT1M13S", "https://www.instagram.com/markthallepfefferberg/reel/DfC6RVJIV76/"),
+    ("hugo-michi-ceviche-anekdote-la-victoria-berlin", "reel2_title", "PT15S", "https://www.instagram.com/markthallepfefferberg/reel/Dfm9x4YMwCA/"),
+]
 VIDEO_UPLOADED = "2026-12-02"   # date the video went on the site
 VIDEO_DURATION = "PT45S"
 
@@ -60,15 +64,23 @@ def build(lang):
         "isPartOf": {"@id": f"{BASE}/#website"},
         "about": {"@id": f"{BASE}/#restaurant"},
         "primaryImageOfPage": f"{BASE}/assets/images/{IMG}.jpg",
-        "video": {
+        "video": [{
             "@type": "VideoObject",
-            "name": d["angelo_name"],
+            "name": d["angelo_name"] + ", " + d["angelo_role"],
             "description": d["angelo_text"],
             "thumbnailUrl": f"{BASE}/assets/videos/{VID}-poster.jpg",
             "contentUrl": f"{BASE}/assets/videos/{VID}.mp4",
             "uploadDate": VIDEO_UPLOADED,
             "duration": VIDEO_DURATION,
-        },
+        }] + [{
+            "@type": "VideoObject",
+            "name": d[key],
+            "description": d["description"],
+            "thumbnailUrl": f"{BASE}/assets/videos/{stem}-poster.jpg",
+            "contentUrl": f"{BASE}/assets/videos/{stem}.mp4",
+            "uploadDate": VIDEO_UPLOADED,
+            "duration": dur,
+        } for stem, key, dur, _ in REELS],
     }
     crumbs = {
         "@context": "https://schema.org",
@@ -90,47 +102,96 @@ def build(lang):
     # ── nav: the menu is another page from here ─────────────────────────
     menu_label = re.search(r'<a href="#menu">([^<]*)</a>', t).group(1)
     t = sub1(r'<a href="#menu">', '<a href="menu">', t)
+    t = sub1(r'<a href="about">', '<a href="about" aria-current="page">', t)
     t = sub1(r'(?:\n\s*<!--[^\n]*-->)?\n(\s*)(<a href="\./#story" class="mobile-menu-link">)',
              lambda m: f'\n{m.group(1)}<a href="menu" class="mobile-menu-link">{menu_label}</a>\n{m.group(1)}{m.group(2)}', t)
     t = sub1(r'(<li><a href="\.\./[a-z]{2}/)menu(")', r"\1about\2", t, count=0)
 
-    # ── main ───────────────────────────────────────────────────────────
-    story = "\n".join(f"            <p>{esc(p)}</p>" for p in d["story"])
-    main = f'''<main id="\\1" class="faq">
-      <div class="faq-inner">
-        <p class="faq-kicker">{esc(d["kicker"])}</p>
+    # ── main ── (same building blocks as the home page) ─────────────────
+    STAR = '<img src="../assets/svg/icons/icon-big-star-la-victoria-berlin.svg" alt="" class="dish-star" width="339" height="339" />'
+    SEP_STAR = '<img src="../assets/svg/icons/icon-star-2-la-victoria-berlin.svg" alt="" class="sep-icon" width="125" height="125" loading="lazy">'
+    SEP_ROSE = '<img src="../assets/svg/icons/icon-rose-2-la-victoria-berlin.svg" alt="" class="sep-icon" width="198" height="167" loading="lazy">'
+    sep = "\n          ".join([SEP_STAR, SEP_ROSE, SEP_STAR, SEP_ROSE, SEP_STAR, SEP_ROSE, SEP_STAR])
+    story = "\n".join(f'          <p class="story-body">{esc(p)}</p>' for p in d["story"])
+    reels = "\n".join(
+        f'''        <figure>
+          <video class="ab-video" controls playsinline preload="none" poster="../assets/videos/{stem}-poster.jpg" aria-label="{esc(d[key])}" width="720" height="1280">
+            <source src="../assets/videos/{stem}.mp4" type="video/mp4">
+          </video>
+          <figcaption>{esc(d[key])}</figcaption>
+        </figure>''' for stem, key, _, _ in REELS)
+    main = f'''<main id="\\1" class="about">
+
+    <section class="ab-hero">
+      <div class="ab-title-row">
+        {STAR}
         <h1>{esc(d["h1"])}</h1>
-        <p class="faq-lead">{esc(d["lead"])}</p>
+        {STAR}
+      </div>
+      <div class="hero-rule"></div>
+      <p class="hero-sub">{esc(d["kicker"]).upper()}</p>
+      <div class="hero-rule"></div>
+      <p class="hero-tagline">{esc(d["lead"])}</p>
+    </section>
 
-        <div class="about-story">
-          <figure class="about-figure">
-            <picture>
-              <source type="image/webp" srcset="../assets/images/{IMG}-sm.webp 500w, ../assets/images/{IMG}-md.webp 1000w, ../assets/images/{IMG}.webp 1600w" sizes="(max-width: 720px) 90vw, 340px">
-              <img src="../assets/images/{IMG}-md.jpg" srcset="../assets/images/{IMG}-sm.jpg 500w, ../assets/images/{IMG}-md.jpg 1000w, ../assets/images/{IMG}.jpg 1600w" sizes="(max-width: 720px) 90vw, 340px" alt="{esc(d["photo_alt"])}" width="1600" height="2000">
-            </picture>
-            <figcaption>{esc(d["photo_caption"])}</figcaption>
-          </figure>
-          <div class="about-text">
+    <section class="story-section">
+      <div class="story-inner">
+        <div class="story-text-col">
+          <p class="story-label">{esc(d["team_label"])}</p>
+          <h2 class="story-title">{esc(d["names"]).upper()}</h2>
 {story}
-          </div>
         </div>
+        <figure class="ab-photo-col">
+          <picture>
+            <source type="image/webp" srcset="../assets/images/{IMG}-sm.webp 500w, ../assets/images/{IMG}-md.webp 1000w, ../assets/images/{IMG}.webp 1600w" sizes="(max-width: 768px) 100vw, 50vw">
+            <img src="../assets/images/{IMG}-md.jpg" srcset="../assets/images/{IMG}-sm.jpg 500w, ../assets/images/{IMG}-md.jpg 1000w, ../assets/images/{IMG}.jpg 1600w" sizes="(max-width: 768px) 100vw, 50vw" alt="{esc(d["photo_alt"])}" width="1600" height="2000">
+          </picture>
+          <figcaption>{esc(d["photo_caption"])}</figcaption>
+        </figure>
+      </div>
+    </section>
 
-        <h2>{esc(d["team_title"])}</h2>
-        <div class="about-team">
-          <div>
-            <h3>{esc(d["angelo_name"])}</h3>
-            <p>{esc(d["angelo_text"])}</p>
-          </div>
-          <video class="about-video" controls playsinline preload="none" poster="../assets/videos/{VID}-poster.jpg" aria-label="{esc(d["video_label"])}" width="720" height="1280">
+    <section class="ab-reels">
+      <p class="story-label">{esc(d["reels_label"])}</p>
+      <div class="ab-reels-grid">
+{reels}
+      </div>
+      <p class="ab-reels-credit">{esc(d["reels_credit"])} · <a href="{REELS[0][3]}" target="_blank" rel="nofollow noopener">{esc(d["reels_link"])}</a></p>
+    </section>
+
+    <section class="ab-quote">
+      <blockquote>{esc(d["quote"])}</blockquote>
+      <div class="ab-sep" aria-hidden="true">
+          {sep}
+      </div>
+    </section>
+
+    <section class="ab-team">
+      <div class="sanguches-header">
+        <h2 class="sanguches-title">{esc(d["team_title"])}</h2>
+      </div>
+      <div class="ab-team-grid">
+        <div class="ab-team-media">
+          <video class="ab-video" controls playsinline preload="none" poster="../assets/videos/{VID}-poster.jpg" aria-label="{esc(d["video_label"])}" width="720" height="1280">
             <source src="../assets/videos/{VID}.mp4" type="video/mp4">
           </video>
         </div>
-
-        <div class="faq-cta">
-          <p>{esc(d["cta_text"])}</p>
-          <a href="menu">{esc(d["cta_button"])}</a>
+        <div class="ab-team-body">
+          <div class="dish-name-row">
+            {STAR}
+            <h3 class="dish-name">{esc(d["angelo_name"]).upper()}</h3>
+            {STAR}
+          </div>
+          <p class="dish-subtitle">{esc(d["angelo_role"])}</p>
+          <p class="dish-desc">{esc(d["angelo_text"])}</p>
         </div>
       </div>
+      <div class="faq-cta">
+        <p>{esc(d["cta_text"])}</p>
+        <a href="menu">{esc(d["cta_button"])}</a>
+      </div>
+    </section>
+
     </main>'''
     t = sub1(r'(?:\n\s*<!--[^\n]*-->)?\s*<main id="([^"]+)"[^>]*>.*?</main>',
              lambda m: "\n\n    " + main.replace("\\1", m.group(1)), t, re.S)
