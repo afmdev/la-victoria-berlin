@@ -1,0 +1,175 @@
+{
+  "lang": "es",
+  "locale": "es_ES",
+  "title": "Preguntas frecuentes – Restaurante peruano en Berlín | La Victoria",
+  "description": "¿Qué es el ceviche? ¿De dónde vienen los anticuchos? Respuestas sobre nuestros platos y su historia, horarios, cómo llegar y opciones vegetarianas en La Victoria Berlín.",
+  "kicker": "Bueno saberlo",
+  "h1": "Preguntas frecuentes",
+  "lead": "Todo sobre tu visita a La Victoria, y la historia que hay detrás del ceviche, los anticuchos y el street food de Lima.",
+  "toc_label": "Temas",
+  "nav_label": "FAQ",
+  "home_label": "Inicio",
+  "menu_label": "CARTA",
+  "cta_text": "¿Te ha entrado hambre?",
+  "cta_button": "VER LA CARTA",
+  "home_teaser": "¿Qué es el ceviche? ¿De dónde vienen los anticuchos? Las respuestas, en nuestras preguntas frecuentes",
+  "footer_label": "Preguntas frecuentes",
+  "sections": [
+    {
+      "id": "visita",
+      "title": "Tu visita",
+      "items": [
+        {
+          "q": "¿Dónde comer comida peruana en Berlín?",
+          "a": "La Victoria es un restaurante peruano en la Markthalle Pfefferberg, Schönhauser Allee 176c, en Prenzlauer Berg, a pocos minutos de Berlín-Mitte. Servimos street food de Lima: Ceviche, Anticuchos al carbón, Pollo a la Brasa, Pan con Chicharrón, Papa Rellena y Salchipapa."
+        },
+        {
+          "q": "¿Qué horario tiene La Victoria? ¿Abre los domingos?",
+          "a": "Sí, también los domingos. De martes a jueves y los domingos, de 12:00 a 21:00; viernes y sábados, de 12:00 a 22:00. Los lunes cerramos."
+        },
+        {
+          "q": "¿Hace falta reservar?",
+          "a": "No. No necesitas reserva: ven directamente, pide en nuestro puesto y busca un sitio en la Markthalle."
+        },
+        {
+          "q": "¿Cómo se llega a la Markthalle Pfefferberg?",
+          "a": "Con la U2 hasta Senefelderplatz (5 minutos a pie), con la U8 hasta Rosenthaler Platz (8 minutos) o con el tranvía M2/M8 hasta Eberswalder Straße (3 minutos). La dirección: Schönhauser Allee 176c, 10119 Berlín."
+        },
+        {
+          "q": "¿Puedo pedir para llevar o a domicilio?",
+          "a": "Todos los platos se pueden pedir para llevar: los recoges en nuestro puesto. No tenemos reparto a domicilio."
+        },
+        {
+          "q": "¿Hay platos vegetarianos?",
+          "a": "Sí. Las opciones vegetarianas son el Anticucho de setas ostra y la Papa Rellena de setas. No ofrecemos platos veganos."
+        },
+        {
+          "q": "¿Dónde están los alérgenos?",
+          "a": "En la propia <a href=\"menu\">carta</a>: los alérgenos aparecen como números junto a los platos, y la leyenda está en «Información sobre alérgenos»."
+        },
+        {
+          "q": "¿Hay bebidas?",
+          "a": "Sí, y muchas. En la Markthalle Pfefferberg te espera un bar espléndido donde puedes pedir la bebida que te apetezca. Pide la comida con nosotros, la bebida en el bar y disfruta de las dos juntas."
+        },
+        {
+          "q": "¿Se puede pagar con tarjeta?",
+          "a": "Sí, aceptamos pago con tarjeta."
+        },
+        {
+          "q": "¿Hay vales regalo de La Victoria?",
+          "a": "Sí. <a href=\"https://www.bon-bon.de/gutschein/la-victoria/\" target=\"_blank\" rel=\"nofollow noopener\">Los vales se compran online</a> y se canjean con nosotros en la Markthalle Pfefferberg."
+        }
+      ]
+    },
+    {
+      "id": "platos",
+      "title": "Los platos y su historia",
+      "items": [
+        {
+          "q": "¿Qué es el ceviche?",
+          "a": "El ceviche es el plato nacional del Perú: pescado crudo cocido en jugo de limón y sazonado con ají y sal. El nuestro lleva cebolla roja, ají rocoto, camote y choclo: frío, ácido y picante. Lo preparamos fresco cada día."
+        },
+        {
+          "q": "¿De dónde viene el ceviche?",
+          "a": "Dónde y cuándo nació exactamente el ceviche es motivo de debate. Lo seguro es que en el Perú forma parte de la cultura de la mesa. Desde diciembre de 2023, la preparación y el consumo del ceviche, como expresión de la cocina tradicional peruana, figuran en la Lista Representativa del Patrimonio Cultural Inmaterial de la Humanidad de la UNESCO. El ceviche de hoy es una mezcla de culturas: el limón no llegó al Perú hasta el siglo XVI, con los españoles."
+        },
+        {
+          "q": "¿De dónde viene la palabra «ceviche»?",
+          "a": "Nadie lo sabe con certeza. Una explicación la hace venir del quechua «siwichi», pescado fresco; otra, de un término árabe-hispano para alimentos conservados en ácido, emparentado con «escabeche». Los lingüistas han propuesto más orígenes y la cuestión sigue abierta. En el Perú, por cierto, también se escribe «cebiche»."
+        },
+        {
+          "q": "¿Cuándo se come ceviche en el Perú?",
+          "a": "A diario y en las fiestas. Según la UNESCO, el ceviche está ligado sobre todo a la fiesta de San Pedro, patrón de los pescadores. Además, desde 2008 el Perú celebra cada 28 de junio el Día Nacional del Cebiche."
+        },
+        {
+          "q": "¿Qué son los anticuchos?",
+          "a": "Los anticuchos son brochetas de carne a la parrilla, el clásico de los puestos callejeros de Lima. Los nuestros son de corazón de res en adobo de ají panca, hechos al carbón y servidos con papa y choclo. La versión vegetariana es de setas ostra."
+        },
+        {
+          "q": "¿De dónde vienen los anticuchos?",
+          "a": "Del Perú colonial. En el siglo XIX, el escritor Ricardo Palma los describió como trocitos atravesados por una cañita, asados y condimentados con ají, que en la costa del Perú se comían desde hacía tres siglos. Que hoy se hagan de corazón de res se debe a la cocina afroperuana: las personas africanas esclavizadas convirtieron las vísceras que sus amos despreciaban en uno de los platos más queridos del país. Hay quien les supone raíces más antiguas, con carne de llama, pero no está demostrado."
+        },
+        {
+          "q": "¿Qué es el pollo a la brasa?",
+          "a": "El Pollo a la Brasa es el famoso pollo peruano asado al espiedo. Nosotros lo servimos en sánguche: pollo ahumado en pan suave con lechuga, tomate, crema de ají amarillo y papas al hilo."
+        },
+        {
+          "q": "¿Quién inventó el pollo a la brasa?",
+          "a": "Un suizo en el Perú. Roger Schuler, inmigrante suizo que criaba aves en las afueras de Lima, empezó a asar pollos en una vara sobre las brasas. Había tanta demanda que su compatriota Franz Ulrich le construyó un horno en el que giran varias varas a la vez. Hacia 1950 abrió el restaurante La Granja Azul, el origen de las pollerías peruanas."
+        },
+        {
+          "q": "¿Qué es el pan con chicharrón?",
+          "a": "Un sánguche de chicharrón de cerdo tierno con camote, salsa criolla y nuestras cremas de la casa. En el Perú es el desayuno por excelencia; con nosotros lo tienes todo el día."
+        },
+        {
+          "q": "¿Por qué es tan famoso el pan con chicharrón?",
+          "a": "Porque en Lima es el desayuno de siempre, y desde 2025 además se celebra oficialmente. En septiembre de 2025 ganó la votación online «Mundial de Desayunos» del streamer español Ibai Llanos, en una final contra la arepa venezolana. Pocos días después, el Gobierno del Perú declaró el segundo domingo de septiembre Día Nacional del Pan con Chicharrón."
+        },
+        {
+          "q": "¿Qué es la papa rellena?",
+          "a": "Una masa de papa frita y crujiente con relleno. La nuestra lleva carne de res sazonada, cebolla caramelizada y huevo, con salsa criolla fresca. La versión vegetariana va rellena de setas. Una leyenda muy extendida dice que nació en 1879 como ración duradera para los soldados peruanos, pero no hay pruebas históricas."
+        },
+        {
+          "q": "¿Qué es la salchipapa?",
+          "a": "Papas fritas crujientes con salchicha; las nuestras, con chilimayo y chimichurri. El nombre lo dice todo: «salchicha» y «papa». La salchipapa nació a mediados del siglo XX en las calles de Lima como comida barata para llevar, y hoy se come en todo el Perú."
+        },
+        {
+          "q": "¿Qué es un alfajor?",
+          "a": "Un dulce que nosotros rellenamos de dulce de leche. Los españoles llevaron el alfajor a América y su nombre viene del árabe de la península ibérica. En Lima ya formaba parte de la calle en el siglo XIX: el escritor Ricardo Palma cuenta que el alfajorero pasaba con su pregón a la una en punto."
+        }
+      ]
+    },
+    {
+      "id": "ingredientes",
+      "title": "Los ingredientes",
+      "items": [
+        {
+          "q": "¿Qué ajíes definen la cocina peruana?",
+          "a": "Sobre todo tres: ají amarillo, ají panca y rocoto. El Perú es un país de ajíes: según el Ministerio del Ambiente peruano, allí crecen 14 de las 42 especies de ají conocidas en el mundo, entre ellas las cinco domesticadas. En nuestra cocina, el ají amarillo va en la crema del Pollo a la Brasa, el ají panca en el adobo de los Anticuchos y el rocoto en el Ceviche."
+        },
+        {
+          "q": "¿Qué es el rocoto?",
+          "a": "El rocoto es un ají picante de los Andes que constituye una especie botánica propia (Capsicum pubescens). Su pariente silvestre crece en la cuenca del río Mantaro, en el Perú. En La Victoria, el rocoto pone el picante en el Ceviche."
+        },
+        {
+          "q": "¿Qué es el choclo?",
+          "a": "El choclo es el maíz peruano de granos grandes y claros. De la importancia del maíz en el Perú da idea el Maíz Blanco Gigante Cusco, del Valle Sagrado de los Incas, que tiene denominación de origen desde 2005. Servimos choclo con los Anticuchos y con el Ceviche."
+        },
+        {
+          "q": "¿De dónde viene la papa?",
+          "a": "De los Andes. Según el Centro Internacional de la Papa, con sede en Lima, se cultivó por primera vez hace unos 8.000 años junto al lago Titicaca, en la actual frontera entre el Perú y Bolivia. En los Andes crecen todavía más de 4.000 variedades nativas. Sin ella no habría Papa Rellena ni Salchipapa."
+        },
+        {
+          "q": "¿El camote es pariente de la papa?",
+          "a": "No, aunque en otros países lo llamen batata o patata dulce. El camote es una raíz de la familia de las campanillas; la papa es un tubérculo. También es originario de América Latina, donde se cultiva desde hace más de 5.000 años. En el Perú acompaña al ceviche y al pan con chicharrón."
+        },
+        {
+          "q": "¿De dónde vienen los limones del ceviche?",
+          "a": "Originalmente, de Asia. El limón no llegó al Perú hasta el siglo XVI, con los españoles, y arraigó enseguida, sobre todo en la costa norte, en la región de Piura. Sin él, el ceviche de hoy sería impensable."
+        },
+        {
+          "q": "¿Qué es la salsa criolla?",
+          "a": "La respuesta fresca del Perú a casi todo: cebolla roja crujiente con limón y ají. Con nosotros acompaña a la Papa Rellena y al Pan con Chicharrón."
+        }
+      ]
+    },
+    {
+      "id": "streetfood",
+      "title": "Street food de Lima",
+      "items": [
+        {
+          "q": "¿Qué es el street food peruano?",
+          "a": "Lo que Lima come en la calle: anticuchos a la parrilla, ceviche, sánguches como el pan con chicharrón, papa rellena, salchipapa. No es alta cocina, sino las recetas que toda peruana y todo peruano conoce: rápidas, frescas y con sabores intensos."
+        },
+        {
+          "q": "¿Desde cuándo hay comida callejera en Lima?",
+          "a": "Desde hace siglos. El escritor Ricardo Palma cuenta que en algunas casas de Lima no se consultaba el reloj para saber la hora, sino el pregón de los vendedores ambulantes: la lechera pasaba a las seis, la tamalera a las diez, el alfajorero a la una, y a las tres de la tarde el anticuchero, vendedor de «bisteque en palito»."
+        },
+        {
+          "q": "¿Por qué el restaurante se llama «La Victoria»?",
+          "a": "Por un barrio de Lima. La Victoria es uno de los distritos más populares de la capital peruana: un lugar de mercados, huariques y cebicherías que el diario El Comercio llama la cuna del criollismo. Gente de todo el Perú llevó allí sus recetas, y se come donde pasa la vida: en la calle. Esa es la comida que traemos a Berlín."
+        }
+      ]
+    }
+  ]
+}

@@ -103,6 +103,11 @@
         font-size: 0.8rem; letter-spacing: 0.15em; transition: opacity 0.2s;
       }
       .nav-links a:hover { opacity: 0.6; }
+      /* tablet: 6–7 links must fit between logo and language switcher */
+      @media (min-width: 769px) and (max-width: 1100px) {
+        .nav-links { gap: clamp(0.7rem, 1.6vw, 1.4rem); }
+        .nav-links a { letter-spacing: 0.08em; font-size: 0.8rem; }
+      }
       .nav.scrolled .nav-links a { color: var(--yellow); }
       .nav:not(.scrolled) .nav-links a { color: var(--black); }
 
@@ -155,6 +160,82 @@
       }
       .hero-cta:hover { transform: scale(1.04); }
       .hero-cta:active { transform: scale(0.97); }
+
+      /* ══ FAQ page (<lang>/faq.html, built by scripts/tools/build-faq.py) ══ */
+      .faq { background: var(--yellow); color: var(--black); }
+      .faq-inner {
+        max-width: 860px; margin: 0 auto;
+        padding: clamp(2.5rem, 7vw, 4.5rem) 1.5rem clamp(3rem, 9vw, 5.5rem);
+      }
+      .faq-kicker {
+        font-family: 'Barlow Condensed', sans-serif; font-weight: 700;
+        letter-spacing: 0.25em; text-transform: uppercase;
+        font-size: var(--fs-overline); opacity: 0.6; margin-bottom: 0.5rem;
+      }
+      .faq h1 {
+        font-family: 'Radius', 'Bebas Neue', sans-serif;
+        font-size: clamp(2.6rem, 8vw, 4.8rem); line-height: 0.92;
+        letter-spacing: 0.01em; margin-bottom: 1rem; text-wrap: balance;
+      }
+      .faq-lead {
+        font-family: 'Barlow', sans-serif; font-size: var(--fs-body-lg);
+        line-height: 1.6; opacity: 0.8; margin-bottom: 2rem; max-width: 60ch;
+      }
+      .faq-toc {
+        display: flex; flex-wrap: wrap; gap: 0.6rem; list-style: none;
+        padding: 0; margin-bottom: 1rem;
+      }
+      .faq-toc a {
+        display: inline-block; padding: 0.55rem 1rem;
+        border: 2px solid var(--black);
+        font-family: 'Barlow Condensed', sans-serif; font-weight: 700;
+        font-size: var(--fs-body-sm); letter-spacing: 0.12em; text-transform: uppercase;
+        transition: background 0.15s, color 0.15s;
+      }
+      .faq-toc a:hover, .faq-toc a:focus-visible { background: var(--black); color: var(--yellow); }
+      .faq h2 {
+        font-family: 'Groches', 'Barlow Condensed', sans-serif; font-weight: 900;
+        text-transform: uppercase; letter-spacing: 0.08em; line-height: 1.1;
+        font-size: var(--fs-h3); margin: 3rem 0 1rem;
+        scroll-margin-top: calc(var(--nav-h) + 1rem);
+      }
+      .faq-item { border-top: 1px solid rgba(0,0,0,0.22); }
+      .faq-item:last-of-type { border-bottom: 1px solid rgba(0,0,0,0.22); }
+      .faq-item summary {
+        position: relative; cursor: pointer; list-style: none;
+        padding: 1.1rem 2.6rem 1.1rem 0;
+        font-family: 'Barlow Condensed', sans-serif; font-weight: 700;
+        font-size: clamp(1.2rem, 1.05rem + 0.6vw, 1.5rem); line-height: 1.25;
+      }
+      .faq-item summary::-webkit-details-marker { display: none; }
+      .faq-item summary::after {
+        content: '+'; position: absolute; right: 0.4rem; top: 50%;
+        transform: translateY(-50%);
+        font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 1.8rem; line-height: 1;
+        transition: transform 0.2s;
+      }
+      .faq-item[open] summary::after { transform: translateY(-50%) rotate(45deg); }
+      .faq-item summary:focus-visible { outline: 2px solid var(--black); outline-offset: 2px; }
+      .faq-item h3 { display: inline; font: inherit; }
+      .faq-answer {
+        font-family: 'Barlow', sans-serif; font-size: var(--fs-body);
+        line-height: 1.7; padding: 0 0 1.4rem; max-width: 68ch;
+      }
+      .faq-answer a, .story-link { text-decoration: underline; text-underline-offset: 3px; }
+      .faq-answer a:hover { opacity: 0.65; }
+      .faq-cta { margin-top: 3.5rem; text-align: center; }
+      .faq-cta p {
+        font-family: 'Groches', 'Barlow Condensed', sans-serif; font-weight: 900;
+        text-transform: uppercase; letter-spacing: 0.1em; font-size: var(--fs-h3); margin-bottom: 1.2rem;
+      }
+      .faq-cta a {
+        display: inline-block; padding: 1rem 2.2rem;
+        background: var(--black); color: var(--yellow);
+        font-family: 'Barlow Condensed', sans-serif; font-weight: 800;
+        font-size: 1.15rem; letter-spacing: 0.3em; transition: transform 0.15s;
+      }
+      .faq-cta a:hover { transform: scale(1.04); }
+      .story-link { color: var(--yellow); }
       .hero-sub { text-wrap: balance; }
       .hero-sub-l2 { display: block; } /* H1 splits at the dash: keyword line / place line */
       .hero-wrapper + .hero-wrapper { margin-top: 1rem; } /* tagline + CTA sit right under the H1 rule */

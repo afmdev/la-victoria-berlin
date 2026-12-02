@@ -1,0 +1,175 @@
+{
+  "lang": "fr",
+  "locale": "fr_FR",
+  "title": "Questions fréquentes – Restaurant péruvien à Berlin | La Victoria",
+  "description": "Qu'est-ce que le ceviche ? D'où viennent les anticuchos ? Réponses sur nos plats et leur histoire, les horaires, l'accès et les options végétariennes de La Victoria Berlin.",
+  "kicker": "Bon à savoir",
+  "h1": "Questions fréquentes",
+  "lead": "Tout sur votre visite à La Victoria – et l'histoire du ceviche, des anticuchos et de la street food de Lima.",
+  "toc_label": "Thèmes",
+  "nav_label": "FAQ",
+  "home_label": "Accueil",
+  "menu_label": "CARTE",
+  "cta_text": "Un petit creux ?",
+  "cta_button": "VOIR LA CARTE",
+  "home_teaser": "Qu'est-ce que le ceviche, d'où viennent les anticuchos ? Les réponses dans nos questions fréquentes",
+  "footer_label": "Questions fréquentes",
+  "sections": [
+    {
+      "id": "visite",
+      "title": "Votre visite",
+      "items": [
+        {
+          "q": "Où manger péruvien à Berlin ?",
+          "a": "La Victoria est un restaurant péruvien situé dans la Markthalle Pfefferberg, Schönhauser Allee 176c à Prenzlauer Berg, à quelques minutes de Berlin-Mitte. Nous servons la street food de Lima : Ceviche, Anticuchos grillés au charbon, Pollo a la Brasa, Pan con Chicharrón, Papa Rellena et Salchipapa."
+        },
+        {
+          "q": "Quels sont les horaires de La Victoria ? Est-ce ouvert le dimanche ?",
+          "a": "Oui, le dimanche aussi. Du mardi au jeudi et le dimanche de 12 h à 21 h, le vendredi et le samedi de 12 h à 22 h. Fermé le lundi."
+        },
+        {
+          "q": "Faut-il réserver ?",
+          "a": "Non. Pas besoin de réservation : venez directement, commandez à notre stand et installez-vous dans la halle."
+        },
+        {
+          "q": "Comment se rendre à la Markthalle Pfefferberg ?",
+          "a": "Avec la U2 jusqu'à Senefelderplatz (5 minutes à pied), la U8 jusqu'à Rosenthaler Platz (8 minutes) ou le tram M2/M8 jusqu'à Eberswalder Straße (3 minutes). L'adresse : Schönhauser Allee 176c, 10119 Berlin."
+        },
+        {
+          "q": "Peut-on emporter les plats ou se faire livrer ?",
+          "a": "Tous les plats sont aussi disponibles à emporter : il suffit de les récupérer à notre stand. Nous ne proposons pas de livraison."
+        },
+        {
+          "q": "Y a-t-il des plats végétariens ?",
+          "a": "Oui. En version végétarienne, nous proposons l'Anticucho aux pleurotes et la Papa Rellena aux champignons. Nous ne proposons pas de plats végans."
+        },
+        {
+          "q": "Où trouver les allergènes ?",
+          "a": "Directement sur la <a href=\"menu\">carte</a> : les allergènes sont indiqués par des numéros à côté des plats, et la légende se trouve sous « Informations allergènes »."
+        },
+        {
+          "q": "Y a-t-il des boissons ?",
+          "a": "Oui – et quel choix. La Markthalle Pfefferberg abrite un superbe bar où vous pouvez commander toutes les boissons que vous voulez. Prenez votre plat chez nous, votre verre au bar et savourez les deux ensemble."
+        },
+        {
+          "q": "Peut-on payer par carte ?",
+          "a": "Oui, le paiement par carte est accepté."
+        },
+        {
+          "q": "Existe-t-il des bons cadeaux pour La Victoria ?",
+          "a": "Oui. <a href=\"https://www.bon-bon.de/gutschein/la-victoria/\" target=\"_blank\" rel=\"nofollow noopener\">Les bons s'achètent en ligne</a> et s'utilisent chez nous, à la Markthalle Pfefferberg."
+        }
+      ]
+    },
+    {
+      "id": "plats",
+      "title": "Les plats et leur histoire",
+      "items": [
+        {
+          "q": "Qu'est-ce que le ceviche ?",
+          "a": "Le ceviche est le plat national du Pérou : du poisson cru « cuit » dans le jus de citron vert et assaisonné de piment et de sel. Le nôtre est servi avec oignon rouge, piment rocoto, patate douce et choclo : froid, acidulé, piquant. Nous le préparons frais chaque jour."
+        },
+        {
+          "q": "D'où vient le ceviche ?",
+          "a": "Où et quand le ceviche est né exactement reste discuté. Ce qui est certain : au Pérou, il fait partie intégrante de la culture culinaire. Depuis décembre 2023, la préparation et la consommation du ceviche, expression de la cuisine traditionnelle péruvienne, figurent sur la Liste représentative du patrimoine culturel immatériel de l'humanité de l'UNESCO. Le ceviche d'aujourd'hui est un mélange de cultures : le citron vert n'est arrivé au Pérou qu'au XVIe siècle, avec les Espagnols."
+        },
+        {
+          "q": "D'où vient le mot « ceviche » ?",
+          "a": "Personne ne le sait avec certitude. Une explication le fait remonter au mot quechua « siwichi », poisson frais ; une autre à un terme arabo-espagnol désignant des aliments conservés dans un milieu acide, apparenté à « escabèche ». Les linguistes ont proposé d'autres origines encore : la question n'est pas tranchée. Au Pérou, on écrit d'ailleurs aussi « cebiche »."
+        },
+        {
+          "q": "Quand mange-t-on du ceviche au Pérou ?",
+          "a": "Au quotidien et lors des fêtes. Selon l'UNESCO, le ceviche est particulièrement lié à la fête de saint Pierre, patron des pêcheurs. Depuis 2008, le Pérou célèbre en outre chaque 28 juin le « Día Nacional del Cebiche », la journée nationale du ceviche."
+        },
+        {
+          "q": "Que sont les anticuchos ?",
+          "a": "Les anticuchos sont des brochettes de viande grillées, le grand classique des stands de rue de Lima. Les nôtres sont des brochettes de cœur de bœuf marinées à l'ají panca, grillées au charbon de bois et servies avec pomme de terre et choclo. La version végétarienne est aux pleurotes."
+        },
+        {
+          "q": "D'où viennent les anticuchos ?",
+          "a": "Du Pérou colonial. Au XIXe siècle, l'écrivain Ricardo Palma les décrivait comme de petits morceaux enfilés sur une tige de roseau, grillés et assaisonnés d'ají, que l'on mangeait sur la côte péruvienne depuis trois siècles déjà. Le cœur de bœuf que l'on y trouve aujourd'hui vient de la cuisine afro-péruvienne : les Africains réduits en esclavage ont fait des abats dédaignés par leurs maîtres l'un des plats les plus aimés du pays. Certains leur supposent des racines plus anciennes, avec de la viande de lama, mais rien ne le prouve."
+        },
+        {
+          "q": "Qu'est-ce que le pollo a la brasa ?",
+          "a": "Le Pollo a la Brasa est le célèbre poulet rôti à la broche du Pérou. Nous le servons en sandwich : poulet rôti fumé dans un bun moelleux avec salade, tomate, sauce ají amarillo et pommes paille."
+        },
+        {
+          "q": "Qui a inventé le pollo a la brasa ?",
+          "a": "Un Suisse au Pérou. Roger Schuler, immigré suisse et éleveur de volailles aux portes de Lima, s'est mis à rôtir des poulets à la broche au-dessus des braises. Devant l'affluence, son compatriote Franz Ulrich lui a construit un four où plusieurs broches tournent en même temps. Vers 1950 ouvrait le restaurant « La Granja Azul » : le début des pollerías péruviennes."
+        },
+        {
+          "q": "Qu'est-ce que le pan con chicharrón ?",
+          "a": "Un sandwich de poitrine de porc fondante, patate douce, salsa criolla et nos sauces maison dans un petit pain. Au Pérou, c'est le petit-déjeuner par excellence ; chez nous, il est servi toute la journée."
+        },
+        {
+          "q": "Pourquoi le pan con chicharrón est-il si célèbre ?",
+          "a": "Parce qu'à Lima, c'est le petit-déjeuner par excellence – et, depuis 2025, il est aussi fêté officiellement. En septembre 2025, il a remporté le vote en ligne « Mundial de Desayunos » du streamer espagnol Ibai Llanos, en finale face à l'arepa vénézuélienne. Quelques jours plus tard, le gouvernement péruvien a déclaré le deuxième dimanche de septembre journée nationale du pan con chicharrón."
+        },
+        {
+          "q": "Qu'est-ce que la papa rellena ?",
+          "a": "Une croûte de pomme de terre frite et croustillante, farcie. La nôtre : bœuf épicé, oignons caramélisés et œuf, avec une salsa criolla fraîche. La version végétarienne est aux champignons. Une légende très répandue veut qu'elle soit née en 1879 comme ration de longue conservation pour les soldats péruviens, mais rien ne le prouve historiquement."
+        },
+        {
+          "q": "Qu'est-ce que la salchipapa ?",
+          "a": "Des frites croustillantes avec de la saucisse – chez nous avec chilimayo et chimichurri. Le nom dit tout : « salchicha » (saucisse) et « papa » (pomme de terre). La salchipapa est née au milieu du XXe siècle dans les rues de Lima, comme repas bon marché à manger sur le pouce ; on la trouve aujourd'hui dans tout le Pérou."
+        },
+        {
+          "q": "Qu'est-ce qu'un alfajor ?",
+          "a": "Un biscuit sucré, que nous garnissons de dulce de leche. Ce sont les Espagnols qui ont apporté l'alfajor en Amérique ; son nom vient de l'arabe de la péninsule Ibérique. À Lima, il faisait déjà partie du paysage des rues au XIXe siècle : l'écrivain Ricardo Palma raconte que l'« alfajorero » passait en criant sa marchandise à une heure pile."
+        }
+      ]
+    },
+    {
+      "id": "ingredients",
+      "title": "Les ingrédients",
+      "items": [
+        {
+          "q": "Quels piments caractérisent la cuisine péruvienne ?",
+          "a": "Trois avant tout : l'ají amarillo, l'ají panca et le rocoto. Le Pérou est un pays de piments : selon le ministère péruvien de l'Environnement, on y trouve 14 des 42 espèces de piments connues dans le monde, dont les cinq que l'homme a domestiquées. Chez nous, l'ají amarillo est dans la sauce du Pollo a la Brasa, l'ají panca dans la marinade des Anticuchos et le rocoto dans le Ceviche."
+        },
+        {
+          "q": "Qu'est-ce que le rocoto ?",
+          "a": "Le rocoto est un piment fort des Andes qui forme une espèce botanique à part (Capsicum pubescens). Son parent sauvage pousse dans la vallée du río Mantaro, au Pérou. À La Victoria, c'est le rocoto qui donne son piquant au Ceviche."
+        },
+        {
+          "q": "Qu'est-ce que le choclo ?",
+          "a": "Le choclo est un maïs péruvien aux grains étonnamment gros et clairs. L'importance du maïs au Pérou se mesure au « Maíz Blanco Gigante Cusco », de la Vallée sacrée des Incas, qui bénéficie d'une appellation d'origine depuis 2005. Nous servons le choclo avec les Anticuchos et le Ceviche."
+        },
+        {
+          "q": "D'où vient la pomme de terre ?",
+          "a": "Des Andes. Selon le Centre international de la pomme de terre, à Lima, elle a été cultivée pour la première fois il y a environ 8 000 ans près du lac Titicaca, à l'actuelle frontière entre le Pérou et la Bolivie. Plus de 4 000 variétés locales poussent encore dans les Andes. Sans elle, pas de Papa Rellena ni de Salchipapa."
+        },
+        {
+          "q": "La patate douce est-elle parente de la pomme de terre ?",
+          "a": "Non, malgré son nom. La patate douce – « camote » au Pérou – est une racine de la famille des liserons ; la pomme de terre est un tubercule. Elle vient elle aussi d'Amérique latine, où on la cultive depuis plus de 5 000 ans. Au Pérou, elle accompagne le ceviche et le pan con chicharrón."
+        },
+        {
+          "q": "D'où viennent les citrons verts du ceviche ?",
+          "a": "À l'origine, d'Asie. Le citron vert n'est arrivé au Pérou qu'au XVIe siècle, avec les Espagnols, et s'y est tout de suite plu, surtout sur la côte nord, dans la région de Piura. Sans lui, le ceviche d'aujourd'hui serait impensable."
+        },
+        {
+          "q": "Qu'est-ce que la salsa criolla ?",
+          "a": "La réponse fraîche du Pérou à presque tout : des oignons rouges croquants relevés de citron vert et d'ají. Chez nous, elle accompagne la Papa Rellena et le Pan con Chicharrón."
+        }
+      ]
+    },
+    {
+      "id": "streetfood",
+      "title": "La street food de Lima",
+      "items": [
+        {
+          "q": "Qu'est-ce que la street food péruvienne ?",
+          "a": "Ce que Lima mange dans la rue : anticuchos grillés, ceviche, sandwichs comme le pan con chicharrón, papa rellena, salchipapa. Pas de la grande cuisine de restaurant, mais les recettes que chaque Péruvienne et chaque Péruvien connaît : rapides, fraîches et pleines de goût."
+        },
+        {
+          "q": "Depuis quand y a-t-il de la street food à Lima ?",
+          "a": "Depuis des siècles. L'écrivain Ricardo Palma raconte que, dans certaines maisons de Lima, on ne regardait pas l'horloge pour connaître l'heure : on écoutait les cris des vendeurs ambulants. La laitière passait à six heures, la vendeuse de tamales à dix heures, l'alfajorero à une heure – et à trois heures de l'après-midi l'anticuchero, avec son « bifteck sur bâtonnet »."
+        },
+        {
+          "q": "Pourquoi le restaurant s'appelle-t-il « La Victoria » ?",
+          "a": "D'après un quartier de Lima. La Victoria est l'un des districts les plus populaires de la capitale péruvienne : un lieu de marchés, de petites cantines et de cevicherías, que le journal « El Comercio » appelle le berceau de la culture créole de Lima. Des gens venus de tout le Pérou y ont apporté leurs recettes, et l'on mange là où la vie se passe : dans la rue. C'est exactement cette cuisine que nous apportons à Berlin."
+        }
+      ]
+    }
+  ]
+}

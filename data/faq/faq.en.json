@@ -1,0 +1,175 @@
+{
+  "lang": "en",
+  "locale": "en_GB",
+  "title": "FAQ – Peruvian Restaurant Berlin | La Victoria",
+  "description": "What is ceviche? Where do anticuchos come from? Answers about our dishes and their history, opening hours, how to find us and vegetarian options at La Victoria Berlin.",
+  "kicker": "Good to know",
+  "h1": "Frequently asked questions",
+  "lead": "Everything about your visit to La Victoria – and the story behind ceviche, anticuchos and the street food of Lima.",
+  "toc_label": "Topics",
+  "nav_label": "FAQ",
+  "home_label": "Home",
+  "menu_label": "MENU",
+  "cta_text": "Feeling hungry?",
+  "cta_button": "SEE THE MENU",
+  "home_teaser": "What is ceviche, where do anticuchos come from? Find the answers in our FAQ",
+  "footer_label": "FAQ",
+  "sections": [
+    {
+      "id": "visit",
+      "title": "Your visit",
+      "items": [
+        {
+          "q": "Where can I eat Peruvian food in Berlin?",
+          "a": "La Victoria is a Peruvian restaurant in Markthalle Pfefferberg, Schönhauser Allee 176c in Prenzlauer Berg – a few minutes from Berlin-Mitte. We serve street food from Lima: Ceviche, charcoal-grilled Anticuchos, Pollo a la Brasa, Pan con Chicharrón, Papa Rellena and Salchipapa."
+        },
+        {
+          "q": "When is La Victoria open – on Sundays too?",
+          "a": "Yes, Sundays too. Tuesday to Thursday and Sunday from 12 pm to 9 pm, Friday and Saturday from 12 pm to 10 pm. We are closed on Mondays."
+        },
+        {
+          "q": "Do I need a reservation?",
+          "a": "No. You don't need a reservation – just walk in, order at our stall and find a seat in the market hall."
+        },
+        {
+          "q": "How do I get to Markthalle Pfefferberg?",
+          "a": "Take the U2 to Senefelderplatz (5 minutes on foot), the U8 to Rosenthaler Platz (8 minutes) or tram M2/M8 to Eberswalder Straße (3 minutes). The address: Schönhauser Allee 176c, 10119 Berlin."
+        },
+        {
+          "q": "Can I get the food to take away or delivered?",
+          "a": "Every dish is also available to take away – just pick it up at our stall. We don't offer delivery."
+        },
+        {
+          "q": "Are there vegetarian dishes?",
+          "a": "Yes. The vegetarian options are the Anticucho with oyster mushrooms and the Papa Rellena with mushrooms. We don't offer vegan dishes."
+        },
+        {
+          "q": "Where can I find the allergens?",
+          "a": "Right on the <a href=\"menu\">menu</a>: allergens are shown as numbers next to the dishes, and the key is under “Allergen information”."
+        },
+        {
+          "q": "Are there drinks?",
+          "a": "Yes – and plenty of them. Markthalle Pfefferberg has a great bar where you can order any drink you like. Get your food from us, your drink from the bar and enjoy them together."
+        },
+        {
+          "q": "Can I pay by card?",
+          "a": "Yes, we accept card payments."
+        },
+        {
+          "q": "Are there gift vouchers for La Victoria?",
+          "a": "Yes. <a href=\"https://www.bon-bon.de/gutschein/la-victoria/\" target=\"_blank\" rel=\"nofollow noopener\">You can buy vouchers online</a> and redeem them with us at Markthalle Pfefferberg."
+        }
+      ]
+    },
+    {
+      "id": "dishes",
+      "title": "The dishes and their history",
+      "items": [
+        {
+          "q": "What is ceviche?",
+          "a": "Ceviche is Peru's national dish: raw fish cured in lime juice and seasoned with chilli and salt. Ours comes with red onions, rocoto chilli, sweet potato and choclo – cold, sour, spicy. We make it fresh every day."
+        },
+        {
+          "q": "Where does ceviche come from?",
+          "a": "Exactly where and when ceviche first appeared is disputed. What is certain: in Peru it is a fixed part of food culture. Since December 2023, the preparation and enjoyment of ceviche, as an expression of traditional Peruvian cuisine, has been on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity. Today's ceviche is a blend of cultures: the lime only reached Peru in the 16th century, with the Spanish."
+        },
+        {
+          "q": "Where does the name “ceviche” come from?",
+          "a": "Nobody knows for sure. One explanation traces the word to the Quechua “siwichi”, meaning fresh fish; another to an Arabic-Spanish term for food preserved in acid, related to “escabeche”. Linguists have proposed other origins too – the question is not settled. In Peru, by the way, it is also spelled “cebiche”."
+        },
+        {
+          "q": "When do Peruvians eat ceviche?",
+          "a": "Day to day and at celebrations. According to UNESCO, ceviche is especially linked to the feast of Saint Peter, patron saint of fishers. Since 2008 Peru has also celebrated the “Día Nacional del Cebiche”, national ceviche day, every 28 June."
+        },
+        {
+          "q": "What are anticuchos?",
+          "a": "Anticuchos are grilled meat skewers – the classic of Lima's street stalls. Ours are beef heart skewers in an ají panca marinade, grilled over charcoal and served with potato and choclo. The vegetarian version comes with oyster mushrooms."
+        },
+        {
+          "q": "Where do anticuchos come from?",
+          "a": "From colonial Peru. In the 19th century the writer Ricardo Palma described them as small pieces on a cane skewer, grilled and seasoned with ají, which people on Peru's coast had been eating for three centuries. The beef heart on today's skewer goes back to Afro-Peruvian cooking: enslaved Africans turned the offal their masters rejected into one of the country's best-loved dishes. Some suspect even older roots using llama meat – but that is not proven."
+        },
+        {
+          "q": "What is pollo a la brasa?",
+          "a": "Pollo a la Brasa is Peru's famous rotisserie chicken. We serve it as a sandwich: smoky rotisserie chicken in a soft bun with lettuce, tomato, ají amarillo sauce and potato sticks."
+        },
+        {
+          "q": "Who invented pollo a la brasa?",
+          "a": "A Swiss man in Peru. Roger Schuler, an immigrant from Switzerland who kept poultry on the outskirts of Lima, started roasting chickens on a spit over embers. Demand was so high that his compatriot Franz Ulrich built him an oven in which several spits turn at once. Around 1950 the restaurant “La Granja Azul” opened – the beginning of Peru's pollerías."
+        },
+        {
+          "q": "What is pan con chicharrón?",
+          "a": "A sandwich of tender pork belly, slices of sweet potato, salsa criolla and our house sauces in a bread roll. In Peru it is the breakfast par excellence – with us you can have it all day."
+        },
+        {
+          "q": "Why is pan con chicharrón so famous?",
+          "a": "Because it is Lima's breakfast like nothing else – and since 2025 it has been officially celebrated. In September 2025 it won the online vote “Mundial de Desayunos” run by the Spanish streamer Ibai Llanos, beating the Venezuelan arepa in the final. A few days later Peru's government declared the second Sunday of September the national day of pan con chicharrón."
+        },
+        {
+          "q": "What is papa rellena?",
+          "a": "A crisp, deep-fried potato shell with a filling. Ours: seasoned beef, caramelised onions and egg, with fresh salsa criolla. The vegetarian version is filled with mushrooms. A popular legend says it was created in 1879 as long-lasting rations for Peruvian soldiers – there is no historical proof of that."
+        },
+        {
+          "q": "What is salchipapa?",
+          "a": "Crispy fries with sausage – ours come with chilimayo and chimichurri. The name says it all: “salchicha” (sausage) and “papa” (potato). Salchipapa appeared in the mid-20th century on the streets of Lima as cheap food on the go, and today it is at home all over Peru."
+        },
+        {
+          "q": "What is an alfajor?",
+          "a": "A sweet biscuit, which we fill with dulce de leche. The Spanish brought the alfajor to the Americas; its name comes from the Arabic of the Iberian Peninsula. In Lima it was already part of street life in the 19th century: the writer Ricardo Palma tells how the “alfajorero” passed through the streets calling his wares at one o'clock sharp."
+        }
+      ]
+    },
+    {
+      "id": "ingredients",
+      "title": "The ingredients",
+      "items": [
+        {
+          "q": "Which chillies define Peruvian cooking?",
+          "a": "Three above all: ají amarillo, ají panca and rocoto. Peru is a land of chillies – according to Peru's environment ministry, 14 of the 42 chilli species known worldwide grow there, including all five that humans have domesticated. With us, ají amarillo is in the sauce for the Pollo a la Brasa, ají panca in the marinade of the Anticuchos, and rocoto in the Ceviche."
+        },
+        {
+          "q": "What is rocoto?",
+          "a": "Rocoto is a hot chilli from the Andes that is a botanical species of its own (Capsicum pubescens). Its wild relative grows in the valley of the Mantaro river in Peru. At La Victoria, rocoto gives the Ceviche its heat."
+        },
+        {
+          "q": "What is choclo?",
+          "a": "Choclo is Peruvian corn with strikingly large, pale kernels. How much corn matters in Peru is shown by the “Maíz Blanco Gigante Cusco” from the Sacred Valley of the Incas, which has held a protected designation of origin since 2005. We serve choclo with the Anticuchos and the Ceviche."
+        },
+        {
+          "q": "Where does the potato come from?",
+          "a": "From the Andes. According to the International Potato Center in Lima, it was first cultivated around 8,000 years ago near Lake Titicaca, on today's border between Peru and Bolivia. More than 4,000 native potato varieties still grow in the Andes. Without them there would be no Papa Rellena and no Salchipapa."
+        },
+        {
+          "q": "Is the sweet potato related to the potato?",
+          "a": "No, despite the name. The sweet potato – “camote” in Peru – is a root and belongs to the morning glory family; the potato is a tuber. It too comes from Latin America, where it has been grown for more than 5,000 years. In Peru it belongs with ceviche and pan con chicharrón."
+        },
+        {
+          "q": "Where do the limes in ceviche come from?",
+          "a": "Originally from Asia. The lime only reached Peru in the 16th century with the Spanish – and felt at home right away, above all on the north coast, in the Piura region. Without it, today's ceviche would be unthinkable."
+        },
+        {
+          "q": "What is salsa criolla?",
+          "a": "Peru's fresh answer to almost everything: a crunchy relish of red onions with lime and ají. With us it goes with the Papa Rellena and the Pan con Chicharrón."
+        }
+      ]
+    },
+    {
+      "id": "streetfood",
+      "title": "Street food from Lima",
+      "items": [
+        {
+          "q": "What is Peruvian street food?",
+          "a": "The food Lima eats on the street: grilled anticuchos, ceviche, sandwiches like pan con chicharrón, papa rellena, salchipapa. Not fine dining, but the recipes every Peruvian knows – quick, fresh and full of flavour."
+        },
+        {
+          "q": "How long has there been street food in Lima?",
+          "a": "For centuries. The writer Ricardo Palma tells how, in some Lima households, people did not look at the clock to know the time but listened to the cries of the street vendors: the milk woman came at six, the tamal seller at ten, the alfajorero at one – and at three in the afternoon the anticuchero with his “steak on a stick”."
+        },
+        {
+          "q": "Why is the restaurant called “La Victoria”?",
+          "a": "After a neighbourhood in Lima. La Victoria is one of the most down-to-earth districts of the Peruvian capital – a place of markets, small eateries and cevicherías that the newspaper “El Comercio” calls the cradle of Lima's criollo culture. People from all over Peru brought their recipes there, and people eat where life happens: on the street. That is exactly the food we bring to Berlin."
+        }
+      ]
+    }
+  ]
+}

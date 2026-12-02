@@ -40,6 +40,14 @@
 - [Carte (Français)](https://www.lavictoria.berlin/fr/menu)
 - [Menu (Italiano)](https://www.lavictoria.berlin/it/menu)
 
+## FAQ
+
+- [Häufige Fragen / FAQ (Deutsch)](https://www.lavictoria.berlin/de/faq): practical questions plus the history of the dishes, ingredients and Lima street food
+- [FAQ (English)](https://www.lavictoria.berlin/en/faq)
+- [Preguntas frecuentes (Español)](https://www.lavictoria.berlin/es/faq)
+- [Questions fréquentes (Français)](https://www.lavictoria.berlin/fr/faq)
+- [Domande frequenti (Italiano)](https://www.lavictoria.berlin/it/faq)
+
 ## Legal
 
 - [Impressum](https://www.lavictoria.berlin/impressum)

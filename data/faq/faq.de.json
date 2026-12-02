@@ -1,0 +1,175 @@
+{
+  "lang": "de",
+  "locale": "de_DE",
+  "title": "Häufige Fragen – Peruanisches Restaurant Berlin | La Victoria",
+  "description": "Was ist Ceviche? Woher kommen Anticuchos? Antworten zu unseren Gerichten und ihrer Geschichte, zu Öffnungszeiten, Anfahrt und vegetarischen Optionen bei La Victoria Berlin.",
+  "kicker": "Gut zu wissen",
+  "h1": "Häufige Fragen",
+  "lead": "Alles über deinen Besuch bei La Victoria – und über die Geschichte hinter Ceviche, Anticuchos und dem Street Food aus Lima.",
+  "toc_label": "Themen",
+  "nav_label": "FAQ",
+  "home_label": "Startseite",
+  "menu_label": "SPEISEKARTE",
+  "cta_text": "Hunger bekommen?",
+  "cta_button": "SPEISEKARTE ANSEHEN",
+  "home_teaser": "Was ist Ceviche, woher kommen Anticuchos? Antworten in unseren häufigen Fragen",
+  "footer_label": "Häufige Fragen",
+  "sections": [
+    {
+      "id": "besuch",
+      "title": "Dein Besuch",
+      "items": [
+        {
+          "q": "Wo gibt es peruanisches Essen in Berlin?",
+          "a": "La Victoria ist ein peruanisches Restaurant in der Markthalle Pfefferberg, Schönhauser Allee 176c in Prenzlauer Berg – wenige Minuten von Berlin-Mitte. Wir servieren Street Food aus Lima: Ceviche, Anticuchos vom Holzkohlegrill, Pollo a la Brasa, Pan con Chicharrón, Papa Rellena und Salchipapa."
+        },
+        {
+          "q": "Wann hat La Victoria geöffnet – auch sonntags?",
+          "a": "Ja, auch sonntags. Dienstag bis Donnerstag und Sonntag von 12 bis 21 Uhr, Freitag und Samstag von 12 bis 22 Uhr. Montag ist Ruhetag."
+        },
+        {
+          "q": "Muss ich reservieren?",
+          "a": "Nein. Du brauchst keine Reservierung – komm einfach vorbei, bestell an unserem Stand und such dir einen Platz in der Markthalle."
+        },
+        {
+          "q": "Wie komme ich zur Markthalle Pfefferberg?",
+          "a": "Mit der U2 bis Senefelderplatz (5 Minuten zu Fuß), mit der U8 bis Rosenthaler Platz (8 Minuten) oder mit der Tram M2/M8 bis Eberswalder Straße (3 Minuten). Die Adresse: Schönhauser Allee 176c, 10119 Berlin."
+        },
+        {
+          "q": "Kann ich das Essen mitnehmen oder liefern lassen?",
+          "a": "Alle Gerichte gibt es auch zum Mitnehmen – einfach an unserem Stand abholen. Einen Lieferservice bieten wir nicht an."
+        },
+        {
+          "q": "Gibt es vegetarische Gerichte?",
+          "a": "Ja. Vegetarisch gibt es den Anticucho mit Austernpilzen und die Papa Rellena mit Pilzen. Vegane Gerichte bieten wir nicht an."
+        },
+        {
+          "q": "Wo finde ich die Allergene?",
+          "a": "Direkt auf der <a href=\"menu\">Speisekarte</a>: Die Allergene stehen als Nummern bei den Gerichten, die Erklärung findest du unter „Allergen-Informationen“."
+        },
+        {
+          "q": "Gibt es Getränke?",
+          "a": "Ja – und was für welche. In der Markthalle Pfefferberg erwartet dich eine großartige Bar, an der du jedes Getränk bekommst, das du dir wünschst. Hol dir dein Essen bei uns, deinen Drink an der Bar und genieß beides zusammen."
+        },
+        {
+          "q": "Kann ich mit Karte zahlen?",
+          "a": "Ja, Kartenzahlung ist möglich."
+        },
+        {
+          "q": "Gibt es Gutscheine für La Victoria?",
+          "a": "Ja. <a href=\"https://www.bon-bon.de/gutschein/la-victoria/\" target=\"_blank\" rel=\"nofollow noopener\">Gutscheine kannst du online kaufen</a> und bei uns in der Markthalle Pfefferberg einlösen."
+        }
+      ]
+    },
+    {
+      "id": "gerichte",
+      "title": "Die Gerichte und ihre Geschichte",
+      "items": [
+        {
+          "q": "Was ist Ceviche?",
+          "a": "Ceviche ist Perus Nationalgericht: roher Fisch, in Limettensaft gegart und mit Chili und Salz gewürzt. Bei uns kommt es mit roten Zwiebeln, Rocoto-Chili, Süßkartoffel und Choclo – kalt, sauer, scharf. Wir bereiten es jeden Tag frisch zu."
+        },
+        {
+          "q": "Woher kommt Ceviche?",
+          "a": "Wo und wann Ceviche genau entstand, ist umstritten. Sicher ist: In Peru gehört es fest zur Esskultur. Seit Dezember 2023 stehen die Zubereitung und der Genuss von Ceviche als Ausdruck der traditionellen peruanischen Küche auf der Repräsentativen Liste des immateriellen Kulturerbes der Menschheit der UNESCO. Das Ceviche von heute ist eine Mischung der Kulturen: Die Limette kam erst im 16. Jahrhundert mit den Spaniern nach Peru."
+        },
+        {
+          "q": "Woher kommt der Name „Ceviche“?",
+          "a": "Das weiß niemand sicher. Eine Erklärung führt das Wort auf das Quechua-Wort „siwichi“ für frischen Fisch zurück, eine andere auf einen arabisch-spanischen Begriff für in Säure eingelegte Speisen, verwandt mit „Escabeche“. Sprachforscher haben noch weitere Herleitungen vorgeschlagen – entschieden ist die Frage nicht. In Peru schreibt man übrigens auch „Cebiche“."
+        },
+        {
+          "q": "Wann isst man in Peru Ceviche?",
+          "a": "Im Alltag und zu Festen. Laut UNESCO gehört Ceviche besonders zum Fest des heiligen Petrus, des Schutzpatrons der Fischer. Seit 2008 feiert Peru außerdem jedes Jahr am 28. Juni den „Día Nacional del Cebiche“, den nationalen Ceviche-Tag."
+        },
+        {
+          "q": "Was sind Anticuchos?",
+          "a": "Anticuchos sind gegrillte Fleischspieße – der Klassiker der Straßenstände Limas. Unsere sind Rinderherz-Spieße in Ají-Panca-Marinade, über Holzkohle gegrillt, mit Kartoffel und Choclo. Vegetarisch gibt es sie mit Austernpilzen."
+        },
+        {
+          "q": "Woher kommen Anticuchos?",
+          "a": "Aus dem kolonialen Peru. Der Schriftsteller Ricardo Palma beschrieb sie im 19. Jahrhundert als Stückchen am Rohrspieß, gegrillt und mit Ají gewürzt, die an Perus Küste schon seit drei Jahrhunderten gegessen würden. Dass heute Rinderherz auf den Spieß kommt, geht auf die afroperuanische Küche zurück: Versklavte Afrikanerinnen und Afrikaner machten aus den Innereien, die ihre Herren verschmähten, eines der beliebtesten Gerichte des Landes. Manche vermuten noch ältere Wurzeln mit Lamafleisch – belegt ist das nicht."
+        },
+        {
+          "q": "Was ist Pollo a la Brasa?",
+          "a": "Pollo a la Brasa ist Perus berühmtes Hähnchen vom Drehspieß. Bei uns kommt es als Sandwich: rauchiges Rotisserie-Hähnchen im weichen Bun mit Salat, Tomate, Ají-Amarillo-Sauce und Kartoffelstroh."
+        },
+        {
+          "q": "Wer hat Pollo a la Brasa erfunden?",
+          "a": "Ein Schweizer in Peru. Roger Schuler, Einwanderer aus der Schweiz und Geflügelzüchter am Stadtrand von Lima, begann, Hähnchen am Spieß über der Glut zu grillen. Weil der Andrang so groß war, baute ihm sein Landsmann Franz Ulrich einen Ofen, in dem sich mehrere Spieße gleichzeitig drehen. Um 1950 eröffnete das Restaurant „La Granja Azul“ – der Anfang von Perus Pollerías."
+        },
+        {
+          "q": "Was ist Pan con Chicharrón?",
+          "a": "Ein Sandwich mit zartem Schweinebauch, Süßkartoffelscheiben, Salsa Criolla und unseren Haussaucen im Brötchen. In Peru ist es das Frühstück schlechthin – bei uns bekommst du es den ganzen Tag."
+        },
+        {
+          "q": "Warum ist Pan con Chicharrón so berühmt?",
+          "a": "Weil es in Lima zum Frühstück gehört wie nichts anderes – und seit 2025 auch offiziell gefeiert wird. Im September 2025 gewann es die Online-Abstimmung „Mundial de Desayunos“ des spanischen Streamers Ibai Llanos, im Finale gegen die venezolanische Arepa. Wenige Tage später erklärte Perus Regierung den zweiten Sonntag im September zum nationalen Tag des Pan con Chicharrón."
+        },
+        {
+          "q": "Was ist Papa Rellena?",
+          "a": "Eine knusprig frittierte Kartoffelhülle mit Füllung. Bei uns: gewürztes Rindfleisch, karamellisierte Zwiebeln und Ei, dazu frische Salsa Criolla. Vegetarisch gibt es sie mit Pilzen. Einer verbreiteten Legende nach entstand sie 1879 als haltbarer Proviant für peruanische Soldaten – historisch belegt ist das nicht."
+        },
+        {
+          "q": "Was ist Salchipapa?",
+          "a": "Knusprige Pommes mit Würstchen – bei uns mit Chilimayo und Chimichurri. Der Name verrät es: „salchicha“ (Würstchen) und „papa“ (Kartoffel). Salchipapa entstand Mitte des 20. Jahrhunderts auf den Straßen Limas als günstiges Essen für unterwegs und ist heute in ganz Peru zu Hause."
+        },
+        {
+          "q": "Was ist ein Alfajor?",
+          "a": "Ein süßes Gebäck, bei uns gefüllt mit Dulce de Leche. Die Spanier brachten den Alfajor nach Amerika; sein Name stammt aus dem Arabischen der Iberischen Halbinsel. In Lima gehörte er schon im 19. Jahrhundert zum Straßenbild: Der Schriftsteller Ricardo Palma erzählt, dass der „Alfajorero“ mit seinem Ruf pünktlich um ein Uhr mittags durch die Straßen zog."
+        }
+      ]
+    },
+    {
+      "id": "zutaten",
+      "title": "Die Zutaten",
+      "items": [
+        {
+          "q": "Welche Chilis prägen die peruanische Küche?",
+          "a": "Vor allem drei: Ají Amarillo, Ají Panca und Rocoto. Peru ist ein Land der Chilis – nach Angaben des peruanischen Umweltministeriums wachsen dort 14 der 42 weltweit bekannten Chili-Arten, darunter alle fünf, die der Mensch kultiviert hat. Ají Amarillo steckt bei uns in der Sauce zum Pollo a la Brasa, Ají Panca in der Marinade der Anticuchos, Rocoto im Ceviche."
+        },
+        {
+          "q": "Was ist Rocoto?",
+          "a": "Rocoto ist eine scharfe Chili aus den Anden, die botanisch eine eigene Art bildet (Capsicum pubescens). Ihr wilder Verwandter wächst im Tal des Río Mantaro in Peru. Bei La Victoria sorgt Rocoto für die Schärfe im Ceviche."
+        },
+        {
+          "q": "Was ist Choclo?",
+          "a": "Choclo ist peruanischer Mais mit auffallend großen, hellen Körnern. Wie wichtig Mais in Peru ist, zeigt der „Maíz Blanco Gigante Cusco“ aus dem Heiligen Tal der Inka: Er trägt seit 2005 eine geschützte Herkunftsbezeichnung. Wir servieren Choclo zu den Anticuchos und zum Ceviche."
+        },
+        {
+          "q": "Woher kommt die Kartoffel?",
+          "a": "Aus den Anden. Nach Angaben des Internationalen Kartoffelzentrums in Lima wurde sie vor rund 8.000 Jahren am Titicacasee erstmals angebaut, an der heutigen Grenze zwischen Peru und Bolivien. Bis heute wachsen in den Anden mehr als 4.000 heimische Kartoffelsorten. Ohne sie gäbe es weder Papa Rellena noch Salchipapa."
+        },
+        {
+          "q": "Ist die Süßkartoffel mit der Kartoffel verwandt?",
+          "a": "Nein, trotz des Namens. Die Süßkartoffel – in Peru „Camote“ – ist eine Wurzel und gehört zu den Windengewächsen; die Kartoffel ist eine Knolle. Auch sie stammt aus Lateinamerika und wird dort seit mehr als 5.000 Jahren angebaut. In Peru gehört sie zum Ceviche und zum Pan con Chicharrón."
+        },
+        {
+          "q": "Woher kommen die Limetten im Ceviche?",
+          "a": "Ursprünglich aus Asien. Nach Peru kam die Limette erst im 16. Jahrhundert mit den Spaniern – und fühlte sich vor allem an der Nordküste, in der Region Piura, sofort zu Hause. Ohne sie wäre Ceviche heute nicht denkbar."
+        },
+        {
+          "q": "Was ist Salsa Criolla?",
+          "a": "Perus frische Antwort auf fast alles: ein knackiges Relish aus roten Zwiebeln mit Limette und Ají. Bei uns begleitet sie die Papa Rellena und das Pan con Chicharrón."
+        }
+      ]
+    },
+    {
+      "id": "streetfood",
+      "title": "Street Food aus Lima",
+      "items": [
+        {
+          "q": "Was ist peruanisches Street Food?",
+          "a": "Das Essen, das Lima auf der Straße isst: Anticuchos vom Grill, Ceviche, Sandwiches wie Pan con Chicharrón, Papa Rellena, Salchipapa. Keine gehobene Restaurantküche, sondern die Rezepte, die jede Peruanerin und jeder Peruaner kennt – schnell, frisch und mit kräftigen Aromen."
+        },
+        {
+          "q": "Seit wann gibt es Street Food in Lima?",
+          "a": "Seit Jahrhunderten. Der Schriftsteller Ricardo Palma erzählt, dass man in manchen Häusern Limas nicht auf die Uhr schaute, um die Zeit zu wissen, sondern auf die Rufe der Straßenverkäufer hörte: Die Milchfrau kam um sechs, die Tamal-Verkäuferin um zehn, der Alfajorero um eins – und um drei Uhr nachmittags der Anticuchero mit seinem „Beefsteak am Stäbchen“."
+        },
+        {
+          "q": "Warum heißt das Restaurant „La Victoria“?",
+          "a": "Nach einem Viertel in Lima. La Victoria ist einer der volkstümlichsten Bezirke der peruanischen Hauptstadt – ein Ort der Märkte, der kleinen Garküchen und Cevicherías, den die Zeitung „El Comercio“ die Wiege der kreolischen Kultur Limas nennt. Menschen aus ganz Peru brachten ihre Rezepte dorthin, und gegessen wird, wo das Leben spielt: auf der Straße. Genau dieses Essen bringen wir nach Berlin."
+        }
+      ]
+    }
+  ]
+}

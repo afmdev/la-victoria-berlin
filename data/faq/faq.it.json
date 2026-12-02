@@ -1,0 +1,175 @@
+{
+  "lang": "it",
+  "locale": "it_IT",
+  "title": "Domande frequenti – Ristorante peruviano a Berlino | La Victoria",
+  "description": "Che cos'è il ceviche? Da dove vengono gli anticuchos? Risposte sui nostri piatti e la loro storia, orari, come arrivare e opzioni vegetariane da La Victoria Berlino.",
+  "kicker": "Buono a sapersi",
+  "h1": "Domande frequenti",
+  "lead": "Tutto sulla tua visita a La Victoria – e la storia del ceviche, degli anticuchos e dello street food di Lima.",
+  "toc_label": "Temi",
+  "nav_label": "FAQ",
+  "home_label": "Home",
+  "menu_label": "MENU",
+  "cta_text": "Ti è venuta fame?",
+  "cta_button": "GUARDA IL MENU",
+  "home_teaser": "Che cos'è il ceviche, da dove vengono gli anticuchos? Le risposte nelle nostre domande frequenti",
+  "footer_label": "Domande frequenti",
+  "sections": [
+    {
+      "id": "visita",
+      "title": "La tua visita",
+      "items": [
+        {
+          "q": "Dove mangiare peruviano a Berlino?",
+          "a": "La Victoria è un ristorante peruviano nella Markthalle Pfefferberg, Schönhauser Allee 176c a Prenzlauer Berg, a pochi minuti da Berlino-Mitte. Serviamo lo street food di Lima: Ceviche, Anticuchos alla brace, Pollo a la Brasa, Pan con Chicharrón, Papa Rellena e Salchipapa."
+        },
+        {
+          "q": "Quali sono gli orari di La Victoria? È aperto la domenica?",
+          "a": "Sì, anche la domenica. Dal martedì al giovedì e la domenica dalle 12 alle 21, venerdì e sabato dalle 12 alle 22. Lunedì chiuso."
+        },
+        {
+          "q": "Bisogna prenotare?",
+          "a": "No. Non serve prenotare: passa direttamente, ordina al nostro banco e cerca un posto nella Markthalle."
+        },
+        {
+          "q": "Come si arriva alla Markthalle Pfefferberg?",
+          "a": "Con la U2 fino a Senefelderplatz (5 minuti a piedi), con la U8 fino a Rosenthaler Platz (8 minuti) oppure con il tram M2/M8 fino a Eberswalder Straße (3 minuti). L'indirizzo: Schönhauser Allee 176c, 10119 Berlino."
+        },
+        {
+          "q": "Si può ordinare da asporto o a domicilio?",
+          "a": "Tutti i piatti sono disponibili anche da asporto: basta ritirarli al nostro banco. Non offriamo un servizio di consegna."
+        },
+        {
+          "q": "Ci sono piatti vegetariani?",
+          "a": "Sì. Le opzioni vegetariane sono l'Anticucho di funghi pleurotus e la Papa Rellena ai funghi. Non offriamo piatti vegani."
+        },
+        {
+          "q": "Dove trovo gli allergeni?",
+          "a": "Direttamente nel <a href=\"menu\">menu</a>: gli allergeni sono indicati con dei numeri accanto ai piatti e la legenda si trova sotto «Informazioni allergeni»."
+        },
+        {
+          "q": "Ci sono bevande?",
+          "a": "Sì, eccome. Nella Markthalle Pfefferberg ti aspetta uno splendido bar dove puoi ordinare qualsiasi bevanda desideri. Prendi il cibo da noi, il drink al bar e gustali insieme."
+        },
+        {
+          "q": "Si può pagare con carta?",
+          "a": "Sì, accettiamo pagamenti con carta."
+        },
+        {
+          "q": "Esistono buoni regalo per La Victoria?",
+          "a": "Sì. <a href=\"https://www.bon-bon.de/gutschein/la-victoria/\" target=\"_blank\" rel=\"nofollow noopener\">I buoni si acquistano online</a> e si utilizzano da noi, nella Markthalle Pfefferberg."
+        }
+      ]
+    },
+    {
+      "id": "piatti",
+      "title": "I piatti e la loro storia",
+      "items": [
+        {
+          "q": "Che cos'è il ceviche?",
+          "a": "Il ceviche è il piatto nazionale del Perù: pesce crudo «cotto» nel succo di lime e condito con peperoncino e sale. Il nostro è servito con cipolla rossa, peperoncino rocoto, patata dolce e choclo: freddo, aspro, piccante. Lo prepariamo fresco ogni giorno."
+        },
+        {
+          "q": "Da dove viene il ceviche?",
+          "a": "Dove e quando sia nato esattamente il ceviche è oggetto di discussione. Di certo, in Perù fa parte della cultura della tavola. Dal dicembre 2023 la preparazione e il consumo del ceviche, espressione della cucina tradizionale peruviana, figurano nella Lista rappresentativa del patrimonio culturale immateriale dell'umanità dell'UNESCO. Il ceviche di oggi è un incontro di culture: il lime è arrivato in Perù solo nel XVI secolo, con gli spagnoli."
+        },
+        {
+          "q": "Da dove viene la parola «ceviche»?",
+          "a": "Nessuno lo sa con certezza. Una spiegazione la fa risalire alla parola quechua «siwichi», pesce fresco; un'altra a un termine arabo-spagnolo per i cibi conservati in un ambiente acido, imparentato con «escabeche». I linguisti hanno proposto anche altre origini e la questione resta aperta. In Perù, tra l'altro, si scrive anche «cebiche»."
+        },
+        {
+          "q": "Quando si mangia il ceviche in Perù?",
+          "a": "Tutti i giorni e nelle feste. Secondo l'UNESCO il ceviche è legato in particolare alla festa di San Pietro, patrono dei pescatori. Dal 2008, inoltre, il Perù celebra ogni 28 giugno il «Día Nacional del Cebiche», la giornata nazionale del ceviche."
+        },
+        {
+          "q": "Che cosa sono gli anticuchos?",
+          "a": "Gli anticuchos sono spiedini di carne alla griglia, il classico dei chioschi di strada di Lima. I nostri sono spiedini di cuore di manzo marinati all'ají panca, grigliati sul carbone e serviti con patate e choclo. La versione vegetariana è con funghi pleurotus."
+        },
+        {
+          "q": "Da dove vengono gli anticuchos?",
+          "a": "Dal Perù coloniale. Nell'Ottocento lo scrittore Ricardo Palma li descriveva come pezzetti infilzati su una cannuccia, arrostiti e conditi con ají, che sulla costa del Perù si mangiavano già da tre secoli. Il cuore di manzo che oggi finisce sullo spiedino si deve alla cucina afroperuviana: gli africani ridotti in schiavitù trasformarono le frattaglie rifiutate dai loro padroni in uno dei piatti più amati del Paese. C'è chi ipotizza radici ancora più antiche, con carne di lama, ma non è dimostrato."
+        },
+        {
+          "q": "Che cos'è il pollo a la brasa?",
+          "a": "Il Pollo a la Brasa è il celebre pollo allo spiedo del Perù. Noi lo serviamo in formato panino: pollo allo spiedo affumicato in un bun morbido con insalata, pomodoro, salsa di ají amarillo e patate a fiammifero."
+        },
+        {
+          "q": "Chi ha inventato il pollo a la brasa?",
+          "a": "Uno svizzero in Perù. Roger Schuler, immigrato svizzero e allevatore di pollame alle porte di Lima, cominciò ad arrostire i polli allo spiedo sulla brace. La richiesta era tale che il connazionale Franz Ulrich gli costruì un forno in cui girano più spiedi contemporaneamente. Intorno al 1950 aprì il ristorante «La Granja Azul»: l'inizio delle pollerías peruviane."
+        },
+        {
+          "q": "Che cos'è il pan con chicharrón?",
+          "a": "Un panino con pancetta di maiale tenera, patata dolce, salsa criolla e le nostre salse della casa. In Perù è la colazione per eccellenza; da noi lo trovi tutto il giorno."
+        },
+        {
+          "q": "Perché il pan con chicharrón è così famoso?",
+          "a": "Perché a Lima è la colazione per eccellenza, e dal 2025 viene anche festeggiato ufficialmente. Nel settembre 2025 ha vinto la votazione online «Mundial de Desayunos» dello streamer spagnolo Ibai Llanos, in finale contro l'arepa venezuelana. Pochi giorni dopo il governo del Perù ha dichiarato la seconda domenica di settembre giornata nazionale del pan con chicharrón."
+        },
+        {
+          "q": "Che cos'è la papa rellena?",
+          "a": "Un guscio croccante di patate, fritto e ripieno. La nostra: manzo speziato, cipolle caramellate e uovo, con salsa criolla fresca. La versione vegetariana è ai funghi. Secondo una leggenda molto diffusa nacque nel 1879 come razione a lunga conservazione per i soldati peruviani, ma non ci sono prove storiche."
+        },
+        {
+          "q": "Che cos'è la salchipapa?",
+          "a": "Patatine croccanti con würstel – le nostre con chilimayo e chimichurri. Il nome dice tutto: «salchicha» (salsiccia) e «papa» (patata). La salchipapa è nata a metà del Novecento per le strade di Lima come cibo economico da mangiare al volo, e oggi è di casa in tutto il Perù."
+        },
+        {
+          "q": "Che cos'è un alfajor?",
+          "a": "Un dolce che noi farciamo con dulce de leche. Furono gli spagnoli a portare l'alfajor in America; il suo nome viene dall'arabo della penisola iberica. A Lima faceva già parte della vita di strada nell'Ottocento: lo scrittore Ricardo Palma racconta che l'«alfajorero» passava gridando la sua merce all'una in punto."
+        }
+      ]
+    },
+    {
+      "id": "ingredienti",
+      "title": "Gli ingredienti",
+      "items": [
+        {
+          "q": "Quali peperoncini caratterizzano la cucina peruviana?",
+          "a": "Soprattutto tre: ají amarillo, ají panca e rocoto. Il Perù è una terra di peperoncini: secondo il ministero dell'Ambiente peruviano vi crescono 14 delle 42 specie di peperoncino conosciute al mondo, comprese le cinque domesticate dall'uomo. Da noi l'ají amarillo è nella salsa del Pollo a la Brasa, l'ají panca nella marinatura degli Anticuchos e il rocoto nel Ceviche."
+        },
+        {
+          "q": "Che cos'è il rocoto?",
+          "a": "Il rocoto è un peperoncino piccante delle Ande che costituisce una specie botanica a sé (Capsicum pubescens). Il suo parente selvatico cresce nella valle del fiume Mantaro, in Perù. Da La Victoria è il rocoto a dare il piccante al Ceviche."
+        },
+        {
+          "q": "Che cos'è il choclo?",
+          "a": "Il choclo è un mais peruviano dai chicchi sorprendentemente grandi e chiari. Quanto conti il mais in Perù lo dimostra il «Maíz Blanco Gigante Cusco», della Valle Sacra degli Inca, che dal 2005 ha una denominazione di origine protetta. Serviamo il choclo con gli Anticuchos e con il Ceviche."
+        },
+        {
+          "q": "Da dove viene la patata?",
+          "a": "Dalle Ande. Secondo il Centro Internazionale della Patata, con sede a Lima, fu coltivata per la prima volta circa 8.000 anni fa presso il lago Titicaca, sull'attuale confine tra Perù e Bolivia. Nelle Ande crescono ancora oggi più di 4.000 varietà native. Senza di lei non ci sarebbero né Papa Rellena né Salchipapa."
+        },
+        {
+          "q": "La patata dolce è parente della patata?",
+          "a": "No, nonostante il nome. La patata dolce – «camote» in Perù – è una radice della famiglia dei convolvoli; la patata è un tubero. Anche lei viene dall'America Latina, dove si coltiva da più di 5.000 anni. In Perù accompagna il ceviche e il pan con chicharrón."
+        },
+        {
+          "q": "Da dove vengono i lime del ceviche?",
+          "a": "In origine dall'Asia. Il lime è arrivato in Perù solo nel XVI secolo, con gli spagnoli, e si è subito ambientato, soprattutto sulla costa nord, nella regione di Piura. Senza di lui il ceviche di oggi sarebbe impensabile."
+        },
+        {
+          "q": "Che cos'è la salsa criolla?",
+          "a": "La risposta fresca del Perù a quasi tutto: cipolle rosse croccanti con lime e ají. Da noi accompagna la Papa Rellena e il Pan con Chicharrón."
+        }
+      ]
+    },
+    {
+      "id": "streetfood",
+      "title": "Lo street food di Lima",
+      "items": [
+        {
+          "q": "Che cos'è lo street food peruviano?",
+          "a": "Quello che Lima mangia per strada: anticuchos alla griglia, ceviche, panini come il pan con chicharrón, papa rellena, salchipapa. Non alta cucina da ristorante, ma le ricette che ogni peruviana e ogni peruviano conosce: veloci, fresche e dai sapori decisi."
+        },
+        {
+          "q": "Da quando esiste lo street food a Lima?",
+          "a": "Da secoli. Lo scrittore Ricardo Palma racconta che in alcune case di Lima per sapere l'ora non si guardava l'orologio, ma si ascoltavano le grida dei venditori ambulanti: la lattaia passava alle sei, la venditrice di tamales alle dieci, l'alfajorero all'una – e alle tre del pomeriggio l'anticuchero, con la sua «bistecca su stecchino»."
+        },
+        {
+          "q": "Perché il ristorante si chiama «La Victoria»?",
+          "a": "Dal nome di un quartiere di Lima. La Victoria è uno dei distretti più popolari della capitale peruviana: un luogo di mercati, piccole trattorie e cevicherías, che il quotidiano «El Comercio» definisce la culla della cultura creola di Lima. Gente da tutto il Perù vi ha portato le proprie ricette, e si mangia dove scorre la vita: per strada. È proprio questa cucina che portiamo a Berlino."
+        }
+      ]
+    }
+  ]
+}
