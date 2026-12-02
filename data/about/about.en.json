@@ -1,0 +1,26 @@
+{
+  "lang": "en",
+  "locale": "en_GB",
+  "title": "About us – Hugo & Michi | La Victoria Berlin",
+  "description": "Two childhood friends, a charcoal grill and the food of Peru: the story of Hugo and Michi and the team at La Victoria in Markthalle Pfefferberg.",
+  "kicker": "About us",
+  "h1": "Two friends and a grill",
+  "lead": "La Victoria is the story of a friendship – and of the food we grew up with.",
+  "home_label": "Home",
+  "photo_alt": "Hugo and Michi, the founders of La Victoria, in the kitchen at Markthalle Pfefferberg",
+  "photo_caption": "Hugo (left) and Michi (right)",
+  "story": [
+    "Hugo and Michi have known each other since they were kids. Today they cook together at Markthalle Pfefferberg, serving the food they grew up with.",
+    "Hugo is Peruvian and has lived in Berlin for 26 years. Cooking runs in the family: his grandfather had a restaurant, his father runs what Hugo calls the oldest Peruvian restaurant in Berlin, and his brother has one in Peru. He wanted something of his own. He started with a food truck, Señor Ceviche – and whenever there was an event, Michi turned up to help, stood at the till and shouted: “Ceviche, ceviche!”",
+    "Michi grew up in Berlin; his mother is Argentinian. He was an actor, and after years of touring theatres all over Europe he had had enough of travelling. He told his friend. The answer: “Don't you feel like doing something together?”",
+    "That question became La Victoria: two lifelong friends and a kitchen team that cooks to the same standard every single day."
+  ],
+  "team_title": "The team",
+  "angelo_name": "Angelo, our cevichero",
+  "angelo_text": "Fifteen years of kitchen experience, a spell in Arequipa and some of the best cevicherías along the way. Today Angelo makes your ceviche right here at La Victoria, in Markthalle Pfefferberg.",
+  "video_label": "Video: Angelo, cevichero at La Victoria",
+  "cta_text": "Come by and get to know us",
+  "cta_button": "SEE THE MENU",
+  "teaser": "Meet Hugo & Michi, the friends behind La Victoria",
+  "footer_label": "About us"
+}

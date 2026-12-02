@@ -1,0 +1,26 @@
+{
+  "lang": "it",
+  "locale": "it_IT",
+  "title": "Chi siamo – Hugo e Michi | La Victoria Berlino",
+  "description": "Due amici d'infanzia, una griglia a carbone e la cucina del Perù: la storia di Hugo e Michi e della squadra di La Victoria nella Markthalle Pfefferberg.",
+  "kicker": "Chi siamo",
+  "h1": "Due amici e una griglia",
+  "lead": "La Victoria è la storia di un'amicizia, e della cucina con cui siamo cresciuti.",
+  "home_label": "Home",
+  "photo_alt": "Hugo e Michi, i fondatori di La Victoria, nella cucina della Markthalle Pfefferberg",
+  "photo_caption": "Hugo (a sinistra) e Michi (a destra)",
+  "story": [
+    "Hugo e Michi si conoscono da quando erano bambini. Oggi cucinano insieme nella Markthalle Pfefferberg i piatti con cui sono cresciuti.",
+    "Hugo è peruviano e vive a Berlino da 26 anni. La cucina è una questione di famiglia: suo nonno aveva un ristorante, suo padre gestisce quello che Hugo definisce il più antico ristorante peruviano di Berlino, e suo fratello ne ha uno in Perù. Lui voleva qualcosa di suo. Ha cominciato con un food truck, Señor Ceviche, e ogni volta che c'era un evento Michi arrivava a dare una mano, si metteva alla cassa e gridava: «Ceviche, ceviche!»",
+    "Michi è cresciuto a Berlino; sua madre è argentina. Faceva l'attore e, dopo anni di tournée nei teatri di tutta Europa, era stanco di viaggiare. Lo raccontò all'amico. La risposta: «Non ti va di fare qualcosa insieme?»",
+    "Da quella domanda è nata La Victoria: due amici di una vita e una squadra in cucina che mantiene lo stesso livello ogni giorno."
+  ],
+  "team_title": "La squadra",
+  "angelo_name": "Angelo, il nostro cevichero",
+  "angelo_text": "Quindici anni di esperienza in cucina, un periodo ad Arequipa e alcune delle migliori cevicherías lungo il cammino. Oggi Angelo prepara il tuo ceviche qui, da La Victoria, nella Markthalle Pfefferberg.",
+  "video_label": "Video: Angelo, cevichero di La Victoria",
+  "cta_text": "Vieni ad assaggiare e a conoscerci",
+  "cta_button": "GUARDA IL MENU",
+  "teaser": "Conosci Hugo e Michi, gli amici dietro La Victoria",
+  "footer_label": "Chi siamo"
+}

@@ -1,0 +1,26 @@
+{
+  "lang": "fr",
+  "locale": "fr_FR",
+  "title": "À propos – Hugo & Michi | La Victoria Berlin",
+  "description": "Deux amis d'enfance, un gril au charbon et la cuisine du Pérou : l'histoire de Hugo et Michi et de l'équipe de La Victoria à la Markthalle Pfefferberg.",
+  "kicker": "À propos",
+  "h1": "Deux amis et un gril",
+  "lead": "La Victoria, c'est l'histoire d'une amitié – et de la cuisine avec laquelle nous avons grandi.",
+  "home_label": "Accueil",
+  "photo_alt": "Hugo et Michi, les fondateurs de La Victoria, dans la cuisine de la Markthalle Pfefferberg",
+  "photo_caption": "Hugo (à gauche) et Michi (à droite)",
+  "story": [
+    "Hugo et Michi se connaissent depuis l'enfance. Aujourd'hui, ils cuisinent ensemble à la Markthalle Pfefferberg les plats avec lesquels ils ont grandi.",
+    "Hugo est péruvien et vit à Berlin depuis 26 ans. La cuisine est une affaire de famille : son grand-père avait un restaurant, son père tient ce que Hugo appelle le plus ancien restaurant péruvien de Berlin, et son frère en a un au Pérou. Lui voulait quelque chose à lui. Il a commencé avec un food truck, Señor Ceviche – et à chaque événement, Michi venait donner un coup de main, se mettait à la caisse et criait : « Ceviche, ceviche ! »",
+    "Michi a grandi à Berlin ; sa mère est argentine. Il était comédien et, après des années de tournée dans les théâtres de toute l'Europe, il en avait assez de voyager. Il l'a dit à son ami. La réponse : « Ça ne te dirait pas qu'on fasse quelque chose ensemble ? »",
+    "De cette question est née La Victoria : deux amis de toujours et une équipe en cuisine qui garde le même niveau tous les jours."
+  ],
+  "team_title": "L'équipe",
+  "angelo_name": "Angelo, notre cevichero",
+  "angelo_text": "Quinze ans d'expérience en cuisine, un passage par Arequipa et quelques-unes des meilleures cevicherías sur sa route. Aujourd'hui, Angelo prépare votre ceviche ici, à La Victoria, dans la Markthalle Pfefferberg.",
+  "video_label": "Vidéo : Angelo, cevichero de La Victoria",
+  "cta_text": "Venez goûter et faire connaissance",
+  "cta_button": "VOIR LA CARTE",
+  "teaser": "Faites la connaissance de Hugo et Michi, les amis derrière La Victoria",
+  "footer_label": "À propos"
+}

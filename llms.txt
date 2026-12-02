@@ -40,6 +40,14 @@
 - [Carte (Français)](https://www.lavictoria.berlin/fr/menu)
 - [Menu (Italiano)](https://www.lavictoria.berlin/it/menu)
 
+## About
+
+- [Über uns (Deutsch)](https://www.lavictoria.berlin/de/about): the story of the two founders, Hugo and Michi, and the kitchen team
+- [About us (English)](https://www.lavictoria.berlin/en/about)
+- [Sobre nosotros (Español)](https://www.lavictoria.berlin/es/about)
+- [À propos (Français)](https://www.lavictoria.berlin/fr/about)
+- [Chi siamo (Italiano)](https://www.lavictoria.berlin/it/about)
+
 ## FAQ
 
 - [Häufige Fragen / FAQ (Deutsch)](https://www.lavictoria.berlin/de/faq): practical questions plus the history of the dishes, ingredients and Lima street food

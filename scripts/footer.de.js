@@ -36,6 +36,8 @@
     '  </p>',
 
     '  <nav class="footer-legal" aria-label="Rechtliches">',
+    '    <a href="about">Über uns</a>',
+    '    <span aria-hidden="true">·</span>',
     '    <a href="faq">Häufige Fragen</a>',
     '    <span aria-hidden="true">·</span>',
     '    <a href="../impressum">Impressum</a>',

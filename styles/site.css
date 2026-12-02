@@ -236,6 +236,26 @@
       }
       .faq-cta a:hover { transform: scale(1.04); }
       .story-link { color: var(--yellow); }
+      /* ══ About page (<lang>/about.html, built by scripts/tools/build-about.py) — reuses .faq-* shell ══ */
+      .about-story { display: grid; grid-template-columns: minmax(0, 340px) 1fr; gap: clamp(1.5rem, 4vw, 3rem); align-items: start; margin-top: 2.5rem; }
+      .about-figure img { width: 100%; height: auto; display: block; border: 3px solid var(--black); }
+      .about-figure figcaption {
+        font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 0.12em;
+        text-transform: uppercase; font-size: var(--fs-body-sm); margin-top: 0.6rem;
+      }
+      .about-text p, .about-team p {
+        font-family: 'Barlow', sans-serif; font-size: var(--fs-body); line-height: 1.7; margin-bottom: 1.1rem;
+      }
+      .about-team { display: grid; grid-template-columns: 1fr minmax(0, 300px); gap: clamp(1.5rem, 4vw, 3rem); align-items: center; }
+      .about-team h3 {
+        font-family: 'Barlow Condensed', sans-serif; font-weight: 700;
+        font-size: clamp(1.3rem, 1.1rem + 0.8vw, 1.7rem); line-height: 1.2; margin-bottom: 0.6rem;
+      }
+      .about-video { width: 100%; height: auto; aspect-ratio: 9 / 16; display: block; background: var(--black); border: 3px solid var(--black); object-fit: cover; }
+      @media (max-width: 720px) {
+        .about-story, .about-team { grid-template-columns: 1fr; }
+        .about-figure, .about-video { max-width: 420px; margin-inline: auto; }
+      }
       .hero-sub { text-wrap: balance; }
       .hero-sub-l2 { display: block; } /* H1 splits at the dash: keyword line / place line */
       .hero-wrapper + .hero-wrapper { margin-top: 1rem; } /* tagline + CTA sit right under the H1 rule */
@@ -246,6 +266,7 @@
       /* ── Tap targets ≥ 44px without moving the layout: invisible hit areas ── */
       .nav-links a { padding-block: 14px; }
       .nav-hamburger::before { content: ''; position: absolute; inset: -13px -9px; }
+      .footer-legal a { white-space: nowrap; }
       .footer-legal a { position: relative; }
       .footer-legal a::after { content: ''; position: absolute; inset: -14px -4px; }
 
@@ -619,7 +640,7 @@
       .footer-social svg { display: block; }
 
       .footer-legal {
-        display: flex; gap: 0.6rem; justify-content: center; align-items: center;
+        display: flex; flex-wrap: wrap; gap: 0.2rem 0.6rem; justify-content: center; align-items: center;
         font-family: 'Barlow', sans-serif; font-size: 0.8rem; color: #666;
       }
       .footer-legal a {

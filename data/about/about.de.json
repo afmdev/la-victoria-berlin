@@ -1,0 +1,26 @@
+{
+  "lang": "de",
+  "locale": "de_DE",
+  "title": "Über uns – Hugo & Michi | La Victoria Berlin",
+  "description": "Zwei Freunde seit Kindertagen, ein Holzkohlegrill und die Küche Perus: die Geschichte von Hugo und Michi und dem Team von La Victoria in der Markthalle Pfefferberg.",
+  "kicker": "Über uns",
+  "h1": "Zwei Freunde und ein Grill",
+  "lead": "La Victoria ist die Geschichte einer Freundschaft – und des Essens, mit dem wir aufgewachsen sind.",
+  "home_label": "Startseite",
+  "photo_alt": "Hugo und Michi, die Gründer von La Victoria, in der Küche in der Markthalle Pfefferberg",
+  "photo_caption": "Hugo (links) und Michi (rechts)",
+  "story": [
+    "Hugo und Michi kennen sich seit ihrer Kindheit. Heute kochen sie in der Markthalle Pfefferberg gemeinsam das Essen, mit dem sie groß geworden sind.",
+    "Hugo ist Peruaner und lebt seit 26 Jahren in Berlin. Das Kochen liegt in der Familie: Sein Großvater hatte ein Restaurant, sein Vater führt – wie Hugo sagt – das älteste peruanische Restaurant Berlins, sein Bruder eines in Peru. Er wollte etwas Eigenes. Angefangen hat er mit einem Foodtruck, Señor Ceviche – und wann immer ein Event anstand, kam Michi zum Helfen, stellte sich an die Kasse und rief: „Ceviche, Ceviche!“",
+    "Michi ist in Berlin aufgewachsen, seine Mutter ist Argentinierin. Er war Schauspieler und nach Jahren auf Tournee durch die Theater Europas hatte er genug vom Reisen. Das erzählte er seinem Freund. Die Antwort: „Hast du nicht Lust, dass wir etwas zusammen machen?“",
+    "Aus dieser Frage wurde La Victoria: zwei Freunde fürs Leben und ein Küchenteam, das jeden Tag auf demselben Niveau kocht."
+  ],
+  "team_title": "Das Team",
+  "angelo_name": "Angelo, unser Cevichero",
+  "angelo_text": "Fünfzehn Jahre Erfahrung in der Küche, eine Zeit in Arequipa und einige der besten Cevicherías auf seinem Weg. Heute bereitet Angelo dein Ceviche hier bei La Victoria zu, in der Markthalle Pfefferberg.",
+  "video_label": "Video: Angelo, Cevichero bei La Victoria",
+  "cta_text": "Komm vorbei und lern uns kennen",
+  "cta_button": "SPEISEKARTE ANSEHEN",
+  "teaser": "Lern Hugo & Michi kennen, die Freunde hinter La Victoria",
+  "footer_label": "Über uns"
+}

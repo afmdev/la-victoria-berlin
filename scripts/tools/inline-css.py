@@ -33,11 +33,11 @@ CSS = minify_css((ROOT / "styles/site.css").read_text())
 
 FILES = [
     "index.html", "impressum.html", "datenschutz.html", "404.html",
-    "de/index.html", "de/menu.html", "de/faq.html",
-    "en/index.html", "en/menu.html", "en/faq.html",
-    "es/index.html", "es/menu.html", "es/faq.html",
-    "fr/index.html", "fr/menu.html", "fr/faq.html",
-    "it/index.html", "it/menu.html", "it/faq.html",
+    "de/index.html", "de/menu.html", "de/faq.html", "de/about.html",
+    "en/index.html", "en/menu.html", "en/faq.html", "en/about.html",
+    "es/index.html", "es/menu.html", "es/faq.html", "es/about.html",
+    "fr/index.html", "fr/menu.html", "fr/faq.html", "fr/about.html",
+    "it/index.html", "it/menu.html", "it/faq.html", "it/about.html",
 ]
 
 pattern = re.compile(

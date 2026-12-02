@@ -1,0 +1,26 @@
+{
+  "lang": "es",
+  "locale": "es_ES",
+  "title": "Sobre nosotros – Hugo y Michi | La Victoria Berlín",
+  "description": "Dos amigos de la infancia, una parrilla de carbón y la cocina del Perú: la historia de Hugo y Michi y del equipo de La Victoria en la Markthalle Pfefferberg.",
+  "kicker": "Sobre nosotros",
+  "h1": "Dos amigos y una parrilla",
+  "lead": "La Victoria es la historia de una amistad, y de la comida con la que crecimos.",
+  "home_label": "Inicio",
+  "photo_alt": "Hugo y Michi, los fundadores de La Victoria, en la cocina de la Markthalle Pfefferberg",
+  "photo_caption": "Hugo (izquierda) y Michi (derecha)",
+  "story": [
+    "Hugo y Michi se conocen desde niños. Hoy cocinan juntos en la Markthalle Pfefferberg la comida con la que crecieron.",
+    "Hugo es peruano y vive en Berlín desde hace 26 años. La cocina le viene de familia: su abuelo tuvo un restaurante, su padre lleva el que, según Hugo, es el restaurante peruano más antiguo de Berlín, y su hermano tiene otro en el Perú. Él quería algo propio. Empezó con un food truck, Señor Ceviche, y cada vez que había un evento Michi aparecía para echar una mano: se ponía en la caja y gritaba «¡Ceviche, ceviche!».",
+    "Michi creció en Berlín y su madre es argentina. Era actor, y después de años de gira por teatros de toda Europa estaba harto de viajar. Se lo contó a su amigo. La respuesta fue: «¿No tienes ganas de que hagamos algo juntos?».",
+    "De esa pregunta nació La Victoria: dos amigos de toda la vida y un equipo de cocina que mantiene el mismo nivel todos los días."
+  ],
+  "team_title": "El equipo",
+  "angelo_name": "Angelo, nuestro cevichero",
+  "angelo_text": "Quince años de experiencia en cocinas, un tiempo en Arequipa y varias de las mejores cevicherías en su camino. Hoy Angelo prepara tu ceviche aquí, en La Victoria, en la Markthalle Pfefferberg.",
+  "video_label": "Vídeo: Angelo, cevichero de La Victoria",
+  "cta_text": "Ven a probar y ven a conocernos",
+  "cta_button": "VER LA CARTA",
+  "teaser": "Conoce a Hugo y Michi, los amigos detrás de La Victoria",
+  "footer_label": "Sobre nosotros"
+}
