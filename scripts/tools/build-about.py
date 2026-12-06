@@ -22,7 +22,7 @@ REELS = [  # (file stem, json title key, ISO duration, Instagram source)
     ("hugo-michi-gruender-la-victoria-berlin", "reel1_title", "PT1M13S", "https://www.instagram.com/markthallepfefferberg/reel/DfC6RVJIV76/"),
     ("hugo-michi-ceviche-anekdote-la-victoria-berlin", "reel2_title", "PT15S", "https://www.instagram.com/markthallepfefferberg/reel/Dfm9x4YMwCA/"),
 ]
-VIDEO_UPLOADED = "2026-12-02"   # date the video went on the site
+VIDEO_UPLOADED = "2026-12-02T12:00:00+01:00"   # date the video went on the site
 VIDEO_DURATION = "PT45S"
 
 
