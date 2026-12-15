@@ -95,9 +95,130 @@
   .xmas-bar { font-size: 0.9rem; }
 }
 
+/* ── Gift-voucher modal ───────────────────────────────────────── */
+.xm-modal {
+  position: fixed; inset: 0; margin: auto; /* site.css resets margins: re-centre the dialog */
+  width: min(400px, calc(100vw - 1.5rem)); height: fit-content; max-height: calc(100vh - 1.5rem);
+  padding: 0; border: 0; border-radius: 18px; overflow: hidden auto;
+  background: var(--yellow, #fc0); color: var(--black, #1d1d1b);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.55);
+  font-family: 'Barlow Condensed', sans-serif; text-align: center;
+}
+.xm-modal[open] { animation: xm-pop 0.45s cubic-bezier(0.2, 0.9, 0.3, 1.15); }
+.xm-modal::backdrop { background: rgba(15, 36, 24, 0.78); backdrop-filter: blur(3px); }
+@keyframes xm-pop { from { opacity: 0; transform: translateY(18px) scale(0.94); } }
+
+/* the scene: a night-green background with Weihnachtsmarkt decorations around the voucher */
+.xm-scene {
+  position: relative; height: 270px; overflow: hidden;
+  background:
+    radial-gradient(circle at 50% 38%, rgba(255, 214, 102, 0.35), transparent 45%),
+    radial-gradient(circle at 50% 30%, #2f6040 0%, #173322 62%, #0f2418 100%);
+}
+.xm-scene::after { /* a few snowflakes */
+  content: ''; position: absolute; inset: 0; pointer-events: none;
+  background-image:
+    radial-gradient(2px 2px at 12% 18%, #fff 50%, transparent 51%),
+    radial-gradient(2.5px 2.5px at 82% 62%, #fff 50%, transparent 51%),
+    radial-gradient(2px 2px at 30% 74%, #fff 50%, transparent 51%),
+    radial-gradient(3px 3px at 66% 12%, #fff 50%, transparent 51%),
+    radial-gradient(2px 2px at 92% 30%, #fff 50%, transparent 51%),
+    radial-gradient(2.5px 2.5px at 6% 52%, #fff 50%, transparent 51%),
+    radial-gradient(2px 2px at 48% 92%, #fff 50%, transparent 51%);
+  opacity: 0.8;
+}
+.xm-voucher {
+  position: absolute; left: 50%; top: 22px; z-index: 2;
+  width: 158px; height: auto; border-radius: 3px;
+  transform: translateX(-50%) rotate(-4deg);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(0, 0, 0, 0.08);
+}
+.xm-star {
+  position: absolute; left: 16px; top: -4px; z-index: 1; width: 74px;
+  transform-origin: 50% 0; animation: xm-swing 4.5s ease-in-out infinite;
+  filter: drop-shadow(0 0 10px rgba(255, 80, 80, 0.45));
+}
+.xm-bauble { position: absolute; top: 0; z-index: 1; width: 34px; height: auto; transform-origin: 50% 0; animation: xm-swing 3.6s ease-in-out infinite; }
+/* kept clear of the voucher (centre 158px) and the close button */
+.xm-bauble--gold { left: calc(50% - 128px); width: 30px; animation-duration: 4.4s; animation-delay: -1.2s; }
+.xm-bauble--red { right: calc(50% - 128px); }
+.xm-bauble--green { right: 56px; width: 30px; animation-duration: 3.2s; animation-delay: -0.6s; }
+@keyframes xm-swing { 0%, 100% { transform: rotate(4deg); } 50% { transform: rotate(-4deg); } }
+.xm-fir { position: absolute; bottom: -8px; z-index: 3; width: 170px; }
+.xm-fir--left { left: -18px; }
+.xm-fir--right { right: -18px; transform: scaleX(-1); }
+.xm-heart {
+  position: absolute; left: 30px; bottom: 26px; z-index: 4; width: 104px;
+  transform: rotate(-10deg); filter: drop-shadow(0 8px 10px rgba(0, 0, 0, 0.45));
+}
+.xm-straw { position: absolute; z-index: 1; width: 22px; opacity: 0.9; }
+.xm-straw--1 { left: 112px; top: 18px; transform: rotate(12deg); }
+.xm-straw--2 { right: 22px; top: 150px; width: 26px; }
+.xm-countdown {
+  position: absolute; right: 16px; bottom: 22px; z-index: 5; margin: 0;
+  padding: 0.35rem 0.75rem 0.25rem; border-radius: 999px;
+  background: var(--orange, #ef7903); color: var(--black, #1d1d1b);
+  font-weight: 800; font-size: 0.85rem; letter-spacing: 0.05em; text-transform: uppercase;
+  transform: rotate(4deg); box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+}
+.xm-close {
+  position: absolute; z-index: 6; right: 10px; top: 10px; width: 2.4rem; height: 2.4rem;
+  display: grid; place-items: center; padding: 0; border: 0; border-radius: 50%; cursor: pointer;
+  background: rgba(0, 0, 0, 0.55); color: #fff;
+}
+.xm-close svg { width: 14px; height: 14px; }
+
+.xm-body { padding: 1rem 1.5rem 1.25rem; }
+.xm-kicker { margin: 0; color: #a3111d; font-weight: 800; font-size: 0.95rem; letter-spacing: 0.3em; text-transform: uppercase; padding-left: 0.3em; }
+.xm-title {
+  margin: 0.25rem 0 0.5rem; font-family: 'Radius', 'Bebas Neue', sans-serif;
+  font-size: clamp(1.9rem, 8.5vw, 2.4rem); line-height: 0.95; text-transform: uppercase;
+}
+.xm-copy { margin: 0 auto 1rem; max-width: 32ch; font-size: 1.1rem; line-height: 1.3; }
+.xm-amounts { display: flex; justify-content: center; gap: 0.45rem; margin: 0 0 0.9rem; padding: 0; list-style: none; }
+.xm-amounts a {
+  display: block; min-width: 3.7rem; padding: 0.45rem 0.5rem 0.35rem;
+  border: 2px solid var(--black, #1d1d1b); border-radius: 8px;
+  color: var(--black, #1d1d1b); font-weight: 800; font-size: 1.1rem; text-decoration: none;
+  transition: background 0.15s, color 0.15s;
+}
+.xm-amounts a:hover, .xm-amounts a:focus-visible { background: var(--black, #1d1d1b); color: var(--yellow, #fc0); }
+.xm-cta {
+  display: flex; align-items: center; justify-content: center; height: 3.1rem; border-radius: 8px;
+  padding-left: 0.14em; /* balances the trailing letter-spacing */
+  background: #a3111d; color: #fff; font-weight: 800; font-size: 1.2rem; letter-spacing: 0.14em;
+  text-transform: uppercase; text-decoration: none; box-shadow: 0 4px 0 #6d0b13;
+}
+.xm-cta:hover, .xm-cta:focus-visible { background: #c41e2a; }
+.xm-later {
+  margin-top: 0.7rem; padding: 0.4rem 0.8rem; border: 0; background: none; cursor: pointer;
+  color: var(--black, #1d1d1b); font: inherit; font-size: 1rem; text-decoration: underline; text-underline-offset: 3px;
+}
+.xm-modal :focus-visible { outline: 3px solid var(--black, #1d1d1b); outline-offset: 2px; }
+.xm-modal:focus, .xm-modal .xm-title:focus, .xm-modal .xm-title:focus-visible { outline: none; }
+.xm-close:focus-visible { outline-color: #fff; }
+
+@media (max-height: 760px), (max-width: 380px) {
+  .xm-scene { height: 236px; }
+  .xm-copy { font-size: 1.02rem; margin-bottom: 0.8rem; }
+  .xm-body { padding-top: 0.75rem; }
+  .xm-later { margin-top: 0.4rem; }
+}
+@media (max-width: 380px) {
+  .xm-scene { height: 220px; }
+  .xm-voucher { width: 138px; }
+  .xm-heart { width: 88px; left: 18px; }
+  .xm-star { width: 60px; left: 8px; }
+  .xm-bauble--gold, .xm-bauble--green { display: none; }
+  .xm-bauble--red { right: 52px; width: 28px; }
+  .xm-body { padding: 0.9rem 1rem 1rem; }
+  .xm-amounts a { min-width: 3.2rem; font-size: 1rem; }
+}
+
 /* Reduced motion: lights glow steadily, flakes rest where they are. */
 @media (prefers-reduced-motion: reduce) {
   .xmas-glow { animation: none; opacity: 0.7; }
   .xmas-flake { animation: none; top: var(--rest); }
   .xmas-bar, .xmas-bar[hidden] { transition: none; }
+  .xm-modal[open], .xm-star, .xm-bauble { animation: none; }
 }
