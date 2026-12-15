@@ -8,7 +8,7 @@
   if (Date.now() >= END.getTime()) return;
 
   var VOUCHER_URL = 'https://www.bon-bon.de/gutschein/la-victoria/';
-  var CSS_URL = '/styles/xmas.css?v=9';
+  var CSS_URL = '/styles/xmas.css?v=10';
   var BAR_CLOSED_KEY = 'lv_xmas_bar_closed';
 
   var TEXT = {
