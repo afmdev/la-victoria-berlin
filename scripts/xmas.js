@@ -187,10 +187,10 @@
     '<path d="' + HEART_PATH + '" fill="#8a4a22"/>' +
     '<path d="' + HEART_PATH + '" fill="none" stroke="#fff" stroke-width="2.2" stroke-dasharray="0.1 4.2" stroke-linecap="round" transform="translate(7 7.5) scale(.86)"/>' +
     '<circle cx="50" cy="27" r="3" fill="#f3e3c3"/>' +
-    '<text x="50" y="50" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-weight="700" font-size="12" fill="#fff">Frohe</text>' +
-    '<text x="50" y="64" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-weight="700" font-size="9.5" fill="#fff">Weihnachten</text>' +
-    '<circle cx="30" cy="42" r="2.4" fill="#e8343f"/><circle cx="70" cy="42" r="2.4" fill="#2a9d8f"/>' +
-    '<circle cx="50" cy="76" r="2.4" fill="#ffd24d"/></svg>';
+    '<text x="50" y="46" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-weight="700" font-size="12.5" fill="#fff">Frohe</text>' +
+    '<text x="50" y="59" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-weight="700" font-size="9" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#fff">Weihnachten</text>' +
+    '<circle cx="24" cy="38" r="2.4" fill="#e8343f"/><circle cx="76" cy="38" r="2.4" fill="#2a9d8f"/>' +
+    '<circle cx="50" cy="71" r="2.4" fill="#ffd24d"/></svg>';
 
   function strawStar(className) {
     return '<svg class="' + className + '" viewBox="0 0 40 40" aria-hidden="true"><g stroke="#e9c46a" stroke-width="2" stroke-linecap="round">' +
