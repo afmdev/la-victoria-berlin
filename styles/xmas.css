@@ -1,0 +1,103 @@
+/* Christmas mode — loaded by scripts/xmas.js only while the season is on (until 6 Jan). */
+
+/* ── String lights under the navbar ───────────────────────────────
+   The wire and the (dim) bulbs are one repeating SVG tile; on top of each bulb
+   a glow element blinks like real fairy lights (see scripts/xmas.js). */
+.xmas-lights {
+  --tile: 96px; --step: 24px;
+  position: absolute; left: 0; right: 0; top: 100%; height: 20px;
+  pointer-events: none; overflow: hidden;
+  background-image: var(--strip); background-repeat: repeat-x; background-size: var(--tile) 20px;
+}
+.xmas-glow {
+  position: absolute; width: 7.2px; height: 10px; margin: -5px 0 0 -3.6px;
+  border-radius: 50%; background: var(--c);
+  box-shadow: 0 0 4px 1px var(--c), 0 0 11px 2px var(--c);
+  opacity: 0;
+  animation: xmas-blink var(--dur) ease-in-out var(--delay) infinite;
+}
+/* on – glow – off, with each bulb on its own rhythm so the strip sparkles */
+@keyframes xmas-blink {
+  0%, 100% { opacity: 0; }
+  12%, 55% { opacity: 1; }
+  70% { opacity: 0.15; }
+}
+
+/* ── Snow on the home hero ────────────────────────────────────── */
+.xmas-snow { position: absolute; inset: 0; overflow: hidden; pointer-events: none; z-index: 0; }
+.hero > .hero-wrapper { position: relative; z-index: 1; }
+.xmas-flake {
+  position: absolute; top: -16px; border-radius: 50%; background: #fff;
+  /* thin dark rim + white halo: readable on the yellow background */
+  box-shadow: 0 0 0 0.75px rgba(29, 29, 27, 0.18), 0 0 6px 1px rgba(255, 255, 255, 0.95);
+  animation: xmas-fall-a linear infinite;
+}
+.xmas-flake:nth-child(3n + 1) { animation-name: xmas-fall-b; }
+.xmas-flake:nth-child(3n + 2) { animation-name: xmas-fall-c; }
+/* fixed values on purpose: no var()/svh inside keyframes (older iOS Safari) */
+@keyframes xmas-fall-a { from { transform: translate3d(0, 0, 0); } to { transform: translate3d(30px, 110vh, 0); } }
+@keyframes xmas-fall-b { from { transform: translate3d(0, 0, 0); } to { transform: translate3d(-35px, 110vh, 0); } }
+@keyframes xmas-fall-c {
+  from { transform: translate3d(0, 0, 0); }
+  50% { transform: translate3d(18px, 55vh, 0); }
+  to { transform: translate3d(-6px, 110vh, 0); }
+}
+
+/* ── Gift-voucher bar, glued to the bottom edge ───────────────── */
+.xmas-bar {
+  position: fixed; left: var(--frame, 0); right: var(--frame, 0); bottom: 0; z-index: 98;
+  display: flex; align-items: center; justify-content: center; gap: 1rem; min-height: 3.25rem;
+  padding: 0.5rem 3.25rem calc(0.5rem + env(safe-area-inset-bottom));
+  background: var(--black, #1d1d1b); color: var(--yellow, #fc0);
+  font-family: 'Barlow Condensed', sans-serif; font-size: 1.1rem; line-height: 1.2;
+  border-top: 2px solid var(--yellow, #fc0); box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.25);
+  transition: transform 0.35s ease;
+}
+.xmas-bar[hidden] {
+  display: flex; transform: translateY(110%); visibility: hidden;
+  transition: transform 0.35s ease, visibility 0s 0.35s;
+}
+.xmas-icon { font-size: 1.35em; line-height: 1; flex: none; }
+.xmas-text { display: flex; align-items: baseline; gap: 0.45em; flex-wrap: wrap; justify-content: center; }
+.xmas-lead { font-weight: 500; letter-spacing: 0.02em; }
+.xmas-bar strong { font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; white-space: nowrap; }
+/* trailing letter-spacing is compensated in the right padding so the label sits centred */
+.xmas-bar a {
+  flex: none; display: inline-flex; align-items: center; height: 2.1rem;
+  padding: 0.1em calc(1rem - 0.1em) 0 1rem; border-radius: 3px;
+  background: var(--orange, #ef7903); color: var(--black, #1d1d1b);
+  font-weight: 800; text-transform: uppercase; letter-spacing: 0.1em; line-height: 1;
+  text-decoration: none; white-space: nowrap;
+}
+.xmas-bar a:hover, .xmas-bar a:focus-visible { background: var(--yellow, #fc0); }
+.xmas-bar button {
+  position: absolute; right: 0.6rem; top: 50%; transform: translateY(-50%); width: 2.25rem; height: 2.25rem;
+  display: grid; place-items: center; padding: 0; border: 0; background: none; color: inherit; cursor: pointer;
+}
+.xmas-bar button svg { width: 14px; height: 14px; }
+.xmas-bar a:focus-visible, .xmas-bar button:focus-visible { outline: 2px solid var(--yellow, #fc0); outline-offset: 2px; }
+
+@media (max-width: 600px) {
+  .xmas-lights { --tile: 72px; --step: 18px; height: 16px; background-size: var(--tile) 15px; }
+  .xmas-glow { width: 5.4px; height: 7.5px; margin: -3.75px 0 0 -2.7px; }
+  .xmas-bar {
+    font-size: 0.95rem; gap: 0.6rem; min-height: 3rem;
+    padding-left: 0.75rem; padding-right: 0.25rem; justify-content: space-between;
+  }
+  .xmas-lead { display: none; }
+  .xmas-text { flex: 1 1 auto; justify-content: flex-start; min-width: 0; }
+  .xmas-bar strong { letter-spacing: 0.03em; white-space: normal; }
+  .xmas-bar a { height: 1.9rem; padding: 0.1em calc(0.6rem - 0.06em) 0 0.6rem; letter-spacing: 0.06em; }
+  .xmas-bar button { position: static; transform: none; flex: none; width: 2rem; height: 2rem; }
+}
+@media (max-width: 380px) {
+  .xmas-icon { display: none; }
+  .xmas-bar { font-size: 0.9rem; }
+}
+
+/* Reduced motion: lights glow steadily, flakes rest where they are. */
+@media (prefers-reduced-motion: reduce) {
+  .xmas-glow { animation: none; opacity: 0.7; }
+  .xmas-flake { animation: none; top: var(--rest); }
+  .xmas-bar, .xmas-bar[hidden] { transition: none; }
+}
