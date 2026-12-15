@@ -11,7 +11,7 @@ Live: **[www.lavictoria.berlin](https://www.lavictoria.berlin)**
 A static, multi-page marketing site in five languages (DE · EN · ES · FR · IT). Plain HTML, one shared stylesheet and a few small vanilla-JS files — **no build step, no bundler, no framework, no dependencies to install**.
 
 - **Zero third-party scripts.** No analytics, no CDN, no embeds, no cookies. Fonts, reviewer avatars and every asset are self-hosted.
-- **Five complete translations.** There is no runtime i18n; each language is its own fully translated copy under `/de/`, `/en/`, `/es/`, `/fr/`, `/it/`. The root page picks one from the visitor's browser language and redirects.
+- **Five complete translations.** There is no runtime i18n; each language is its own fully translated copy under `/de/`, `/en/`, `/es/`, `/fr/`, `/it/`. `/` answers with a server-side `302` to the visitor's language (`Accept-Language`, fallback `/de/`) via a Cloudflare Pages Function, so Google sees a plain redirector instead of a duplicate of a language page.
 - **Clean URLs.** `/de/`, `/de/menu`, `/impressum` — the `.html` files stay on disk and the host resolves them extensionless.
 - **Built for speed.** The stylesheet is inlined into every page to remove the render-blocking request; the Google-reviews marquee is a pure-CSS animation built lazily on scroll.
 - **SEO.** Per-language `canonical` + `hreflang`, JSON-LD (`Restaurant`, `Menu`, `BreadcrumbList`), per-language sitemaps and an `llms.txt` descriptor.
@@ -19,7 +19,9 @@ A static, multi-page marketing site in five languages (DE · EN · ES · FR · I
 ## Layout
 
 ```
-index.html              # language detection → redirects to /de/, /en/, …
+functions/index.js      # "/" → 302 to /de/, /en/, … by Accept-Language (production)
+_routes.json            # limits the Function to "/" only (everything else stays static)
+index.html              # client-side fallback of the same redirect for local static servers
 <de|en|es|fr|it>/       # one folder per language: index.html + menu.html + sitemap.xml
 impressum.html          # legal pages (German only)
 datenschutz.html

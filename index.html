@@ -11,6 +11,7 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicon/apple-touch-icon.png" />
   <link rel="manifest" href="/assets/favicon/site.webmanifest" />
   <title>Peruanisches Restaurant Berlin – Ceviche &amp; Street Food | La Victoria</title>
+  <link rel="canonical" href="https://www.lavictoria.berlin/de/" />
   <link rel="alternate" hreflang="de" href="https://www.lavictoria.berlin/de/" />
   <link rel="alternate" hreflang="en" href="https://www.lavictoria.berlin/en/" />
   <link rel="alternate" hreflang="es" href="https://www.lavictoria.berlin/es/" />
@@ -32,7 +33,10 @@
   <meta name="twitter:title" content="Peruanisches Restaurant Berlin – Ceviche &amp; Street Food | La Victoria" />
   <meta name="twitter:description" content="Authentische peruanische Straßenküche in Berlin: Anticuchos, Ceviche &amp; Papa Rellena in der Markthalle Pfefferberg, Prenzlauer Berg. Di–So geöffnet." />
   <meta name="twitter:image" content="https://www.lavictoria.berlin/assets/images/og-la-victoria-berlin.jpg" />
-  <!-- Spracherkennung: zuvor gewählte Sprache > Browsersprache > Fallback (de) -->
+  <!-- In Produktion beantwortet functions/index.js "/" mit einem 302 (Accept-Language),
+       diese Datei wird dort nie ausgeliefert. Sie bleibt nur als Fallback für lokale
+       Static-Server (python3 -m http.server).
+       Spracherkennung: zuvor gewählte Sprache > Browsersprache > Fallback (de) -->
   <script>
     (function () {
       var supported = ['de', 'en', 'es', 'fr', 'it'];
