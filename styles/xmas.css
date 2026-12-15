@@ -215,10 +215,3 @@
   .xm-amounts a { min-width: 3.2rem; font-size: 1rem; }
 }
 
-/* Reduced motion: nothing moves — flakes rest where they are, decorations stop swinging.
-   The fairy lights keep twinkling: they only change brightness, nothing travels. */
-@media (prefers-reduced-motion: reduce) {
-  .xmas-snow .xmas-flake { animation: none !important; top: var(--rest); } /* beats the nth-child names and the inline timing */
-  .xmas-bar, .xmas-bar[hidden] { transition: none; }
-  .xm-modal[open], .xm-star, .xm-bauble { animation: none; }
-}

@@ -1,4 +1,5 @@
 // Christmas mode: fairy lights under the navbar, snow on the home hero and a gift-voucher bar.
+// Animations run regardless of prefers-reduced-motion (owner's choice).
 // Switches itself off after Epiphany (END) — no redeploy needed; afterwards delete this file,
 // styles/xmas.css and the <script> tags. No cookies: the closed bar is remembered in localStorage.
 
@@ -7,7 +8,7 @@
   if (Date.now() >= END.getTime()) return;
 
   var VOUCHER_URL = 'https://www.bon-bon.de/gutschein/la-victoria/';
-  var CSS_URL = '/styles/xmas.css?v=8';
+  var CSS_URL = '/styles/xmas.css?v=9';
   var BAR_CLOSED_KEY = 'lv_xmas_bar_closed';
 
   var TEXT = {
@@ -106,8 +107,7 @@
   }
 
   // ── 3) Gift-voucher modal (German Christmas motifs) ─────────────
-  // Shown once per visitor, a few seconds after the first page view; the bar comes after it.
-  var MODAL_SEEN_KEY = 'lv_xmas_modal_seen';
+  // Shown on every load of a home page (the pages with the hero), a few seconds in; the bar comes after it.
   var MODAL_DELAY_MS = 3500;
   var VOUCHER_IMG = '/assets/images/xmas/gutschein-la-victoria.webp';
   var AMOUNTS = [25, 50, 75, 100];
@@ -234,7 +234,6 @@
     dialog.querySelector('.xm-later').addEventListener('click', close);
     dialog.addEventListener('click', function (e) { if (e.target === dialog) close(); }); // backdrop
     dialog.addEventListener('close', function () {
-      try { localStorage.setItem(MODAL_SEEN_KEY, '1'); } catch (e) {}
       dialog.remove();
       onClosed();
     });
@@ -264,9 +263,7 @@
   }
   function showBar() { if (bar) bar.hidden = false; }
 
-  var modalSeen = false;
-  try { modalSeen = localStorage.getItem(MODAL_SEEN_KEY) === '1'; } catch (e) {}
-  if (!modalSeen && typeof HTMLDialogElement === 'function') {
+  if (hero && typeof HTMLDialogElement === 'function') {
     setTimeout(function () {
       // preload the voucher so the modal opens complete
       var img = new Image();
