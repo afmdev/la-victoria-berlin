@@ -8,7 +8,7 @@
   if (Date.now() >= END.getTime()) return;
 
   var VOUCHER_URL = 'https://www.bon-bon.de/gutschein/la-victoria/';
-  var CSS_URL = '/styles/xmas.css?v=10';
+  var CSS_URL = '/styles/xmas.css?v=11';
   var BAR_CLOSED_KEY = 'lv_xmas_bar_closed';
 
   var TEXT = {
@@ -81,14 +81,14 @@
     });
   }
 
-  // ── 2) Snow on the home hero ────────────────────────────────────
-  var hero = document.querySelector('.hero');
-  if (hero) {
+  // ── 2) Snow on every page: a fixed layer over the viewport, so it keeps snowing while scrolling
+  var hero = document.querySelector('.hero'); // home pages (used by the modal below)
+  {
     var snow = document.createElement('div');
     snow.className = 'xmas-snow';
     snow.setAttribute('aria-hidden', 'true');
     var mobile = window.innerWidth < 600;
-    var flakes = mobile ? 22 : 30;
+    var flakes = mobile ? 20 : 28;
     var html = '';
     for (var f = 0; f < flakes; f++) {
       var size = (mobile ? 4 : 3.5) + Math.random() * (mobile ? 5 : 5.5);
@@ -99,11 +99,11 @@
         '--rest:' + (5 + Math.random() * 85).toFixed(1) + '%;' +
         'opacity:' + (0.6 + Math.random() * 0.4).toFixed(2) + ';' +
         'animation-duration:' + duration.toFixed(1) + 's;' +
-        // negative delay: the hero starts already snowing instead of waiting for flakes to fall in
+        // negative delay: the page starts already snowing instead of waiting for flakes to fall in
         'animation-delay:-' + (Math.random() * duration).toFixed(1) + 's"></i>';
     }
     snow.innerHTML = html;
-    hero.insertBefore(snow, hero.firstChild);
+    document.body.appendChild(snow);
   }
 
   // ── 3) Gift-voucher modal (German Christmas motifs) ─────────────

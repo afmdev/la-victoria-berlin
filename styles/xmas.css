@@ -25,9 +25,9 @@
   70% { opacity: 0.15; }
 }
 
-/* ── Snow on the home hero ────────────────────────────────────── */
-.xmas-snow { position: absolute; inset: 0; overflow: hidden; pointer-events: none; z-index: 0; }
-.hero > .hero-wrapper { position: relative; z-index: 1; }
+/* ── Snow on every page ─────────────────────────────────────────
+   Fixed over the viewport, under the navbar (100) and the voucher bar (98); never catches clicks. */
+.xmas-snow { position: fixed; inset: 0; overflow: hidden; pointer-events: none; z-index: 97; }
 .xmas-flake {
   position: absolute; top: -16px; border-radius: 50%; background: #fff;
   /* thin dark rim + white halo: readable on the yellow background */
