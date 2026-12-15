@@ -11,11 +11,11 @@
   var DISMISS_KEY = 'lv_xmas_bar_closed';
 
   var TEXT = {
-    de: { lead: 'Noch ein Weihnachtsgeschenk gesucht?', strong: 'Verschenk La Victoria.', cta: 'Gutschein kaufen', close: 'Schließen' },
-    en: { lead: 'Still looking for a Christmas gift?', strong: 'Give La Victoria.', cta: 'Buy a voucher', close: 'Close' },
-    es: { lead: '¿Buscas un regalo de Navidad?', strong: 'Regala La Victoria.', cta: 'Comprar vale', close: 'Cerrar' },
-    fr: { lead: 'Une idée cadeau pour Noël ?', strong: 'Offrez La Victoria.', cta: 'Acheter un bon', close: 'Fermer' },
-    it: { lead: 'Cerchi un regalo di Natale?', strong: 'Regala La Victoria.', cta: 'Compra un buono', close: 'Chiudi' },
+    de: { lead: 'Noch ein Weihnachtsgeschenk gesucht?', strong: 'Verschenk La\u00a0Victoria.', cta: 'Gutschein kaufen', close: 'Schließen' },
+    en: { lead: 'Still looking for a Christmas gift?', strong: 'Give La\u00a0Victoria.', cta: 'Buy a voucher', close: 'Close' },
+    es: { lead: '¿Buscas un regalo de Navidad?', strong: 'Regala La\u00a0Victoria.', cta: 'Comprar vale', close: 'Cerrar' },
+    fr: { lead: 'Une idée cadeau pour Noël ?', strong: 'Offrez La\u00a0Victoria.', cta: 'Acheter un bon', close: 'Fermer' },
+    it: { lead: 'Cerchi un regalo di Natale?', strong: 'Regala La\u00a0Victoria.', cta: 'Compra un buono', close: 'Chiudi' },
   };
 
   var lang = (document.documentElement.lang || 'de').slice(0, 2).toLowerCase();
@@ -48,19 +48,25 @@
     '@keyframes xmas-twinkle{to{opacity:.85}}' +
     // gift-voucher bar, fixed at the bottom so it never shifts the layout
     '.xmas-bar{position:fixed;left:var(--frame,0);right:var(--frame,0);bottom:var(--frame,0);z-index:98;' +
-    'display:flex;align-items:center;justify-content:center;gap:.75rem 1rem;flex-wrap:wrap;' +
-    'padding:.65rem 3rem .65rem 1rem;background:var(--black,#1d1d1b);color:var(--yellow,#fc0);' +
-    "font-family:'Barlow Condensed',sans-serif;font-size:1.05rem;letter-spacing:.04em;text-align:center;" +
+    'display:flex;align-items:center;justify-content:center;gap:1rem;min-height:3.25rem;' +
+    'padding:.5rem 3.25rem;background:var(--black,#1d1d1b);color:var(--yellow,#fc0);' +
+    "font-family:'Barlow Condensed',sans-serif;font-size:1.1rem;line-height:1.2;" +
     'border-top:2px solid var(--yellow,#fc0);box-shadow:0 -4px 16px rgba(0,0,0,.25);' +
     'transform:translateY(0);transition:transform .35s ease}' +
     '.xmas-bar[hidden]{display:flex;transform:translateY(calc(100% + var(--frame,0px) + 4px));visibility:hidden;' +
     'transition:transform .35s ease,visibility 0s .35s}' +
-    '.xmas-bar strong{font-weight:800;text-transform:uppercase;letter-spacing:.08em}' +
-    '.xmas-bar a{display:inline-block;padding:.35rem .9rem;background:var(--orange,#ef7903);color:var(--black,#1d1d1b);' +
-    'font-weight:800;text-transform:uppercase;letter-spacing:.12em;text-decoration:none;border-radius:2px}' +
+    '.xmas-icon{font-size:1.35em;line-height:1;flex:none}' +
+    '.xmas-text{display:flex;align-items:baseline;gap:.45em;flex-wrap:wrap;justify-content:center}' +
+    '.xmas-lead{font-weight:500;letter-spacing:.02em}' +
+    '.xmas-bar strong{font-weight:800;text-transform:uppercase;letter-spacing:.06em;white-space:nowrap}' +
+    // trailing letter-spacing is compensated in the right padding so the label sits centred
+    '.xmas-bar a{flex:none;display:inline-flex;align-items:center;height:2.1rem;padding:.1em calc(1rem - .1em) 0 1rem;' +
+    'background:var(--orange,#ef7903);color:var(--black,#1d1d1b);font-weight:800;text-transform:uppercase;' +
+    'letter-spacing:.1em;line-height:1;text-decoration:none;white-space:nowrap;border-radius:3px}' +
     '.xmas-bar a:hover,.xmas-bar a:focus-visible{background:var(--yellow,#fc0)}' +
-    '.xmas-bar button{position:absolute;right:.5rem;top:50%;transform:translateY(-50%);width:2.25rem;height:2.25rem;' +
-    'border:0;background:none;color:inherit;font-size:1.4rem;line-height:1;cursor:pointer}' +
+    '.xmas-bar button{position:absolute;right:.6rem;top:50%;transform:translateY(-50%);width:2.25rem;height:2.25rem;' +
+    'display:grid;place-items:center;padding:0;border:0;background:none;color:inherit;cursor:pointer}' +
+    '.xmas-bar button svg{width:14px;height:14px}' +
     '.xmas-bar a:focus-visible,.xmas-bar button:focus-visible{outline:2px solid var(--yellow,#fc0);outline-offset:2px}' +
     // snow on the home hero only
     '.xmas-snow{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}' +
@@ -69,7 +75,9 @@
     '@keyframes xmas-fall{to{transform:translate3d(var(--drift),calc(100svh + 24px),0)}}' +
     '.hero>.hero-wrapper{position:relative;z-index:1}' +
     '@media (prefers-reduced-motion:reduce){.xmas-lights::after{animation:none;opacity:.5}.xmas-bar,.xmas-bar[hidden]{transition:none}}' +
-    '@media (max-width:600px){.xmas-bar{font-size:.9rem;padding:.5rem 2.75rem .5rem .75rem;flex-wrap:nowrap;gap:.6rem}.xmas-lead{display:none}.xmas-bar strong{letter-spacing:.03em;white-space:nowrap}.xmas-bar a{padding:.3rem .55rem;letter-spacing:.06em;white-space:nowrap}.xmas-lights{height:16px;background-size:72px 15px}.xmas-lights::after{background-size:72px 15px;background-position:18px 0}}';
+    '@media (max-width:600px){.xmas-bar{font-size:.95rem;gap:.6rem;min-height:3rem;padding:.4rem .25rem .4rem .75rem;justify-content:space-between}.xmas-lead{display:none}.xmas-text{flex:1 1 auto;justify-content:flex-start;min-width:0}.xmas-bar strong{letter-spacing:.03em;white-space:normal}.xmas-bar a{height:1.9rem;padding:.1em calc(.6rem - .06em) 0 .6rem;letter-spacing:.06em}.xmas-bar button{position:static;transform:none;flex:none;width:2rem;height:2rem}}' +
+    '@media (max-width:380px){.xmas-icon{display:none}.xmas-bar{font-size:.9rem}}' +
+    '@media (max-width:600px){.xmas-lights{height:16px;background-size:72px 15px}.xmas-lights::after{background-size:72px 15px;background-position:18px 0}}';
 
   var style = document.createElement('style');
   style.textContent = css;
@@ -93,9 +101,11 @@
     bar.setAttribute('aria-label', t.cta);
     bar.hidden = true; // slides in after first paint
     bar.innerHTML =
-      '<span>🎁 <span class="xmas-lead">' + t.lead + ' </span><strong>' + t.strong + '</strong></span>' +
+      '<span class="xmas-icon" aria-hidden="true">🎁</span>' +
+      '<span class="xmas-text"><span class="xmas-lead">' + t.lead + '</span><strong>' + t.strong + '</strong></span>' +
       '<a href="' + VOUCHER_URL + '" target="_blank" rel="nofollow noopener">' + t.cta + '</a>' +
-      '<button type="button" aria-label="' + t.close + '">×</button>';
+      '<button type="button" aria-label="' + t.close + '">' +
+      '<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M1 1l12 12M13 1L1 13" stroke="currentColor" stroke-width="2"/></svg></button>';
     bar.querySelector('button').addEventListener('click', function () {
       bar.hidden = true;
       try { localStorage.setItem(DISMISS_KEY, '1'); } catch (e) {}
