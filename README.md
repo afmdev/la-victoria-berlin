@@ -60,14 +60,10 @@ Hosted on **Cloudflare Pages**; `git push` to `main` deploys. `_headers` sets th
 
 The Christmas modal and bar (`scripts/xmas.js`) link to `/go/gutschein?src=…&lang=…`,
 which adds one to a counter and redirects to Bon-bon. The modal also sends one
-`POST /go/seen` when it opens, so clicks can be read as a rate. Only counters are
-stored — no IP, user agent or cookie.
+`POST /go/seen` when it opens, so clicks can be read as a rate.
 
-One-time setup in the Cloudflare dashboard (Workers & Pages → this project → Settings):
+Counters are kept in [Abacus](https://abacus.jasoncameron.dev), a free counting service
+with no account or setup. Only the Pages Function calls it (never the visitor's browser),
+and only counter names are sent — no IP, user agent or cookie.
 
-1. **Bindings → Add → KV namespace**: variable name `CLICKS`, a new namespace (e.g. `lv-clicks`).
-2. **Variables and Secrets → Add**: `STATS_KEY` (type *Secret*), any long random string.
-3. Redeploy (or push any commit).
-
-Numbers: `https://www.lavictoria.berlin/go/stats?key=<STATS_KEY>`. Without `CLICKS` the
-links still redirect, they just are not counted.
+Numbers: <https://www.lavictoria.berlin/go/stats> (noindex, disallowed in robots.txt).

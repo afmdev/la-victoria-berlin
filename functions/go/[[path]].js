@@ -2,62 +2,72 @@
 //
 //   GET  /go/gutschein?src=modal-50&lang=de  → counts the click, 302 to Bon-bon
 //   POST /go/seen?lang=de                    → counts one modal impression (204)
-//   GET  /go/stats?key=…                     → totals and the last 30 days, as a table
+//   GET  /go/stats                           → totals, by language and the last 14 days
 //
-// Only counters are stored: no IP, no user agent, no cookies, nothing per person.
-// Storage is a Cloudflare KV namespace bound as CLICKS. Without that binding the
-// links still work — the click is simply not counted. The stats page needs the
-// STATS_KEY environment variable and stays closed while it is unset.
+// Counters live in Abacus (abacus.jasoncameron.dev), a free counting service that needs
+// no account or configuration. Only this server talks to it — the visitor's browser
+// never does — and only a counter name is sent: no IP, no user agent, no cookies.
+// If Abacus is down the visitor is still redirected; the click is simply not counted.
+//
+// The numbers are not secret (this repository is public), so /go/stats is open but
+// kept out of search engines (noindex + robots.txt).
 
 const VOUCHER_URL = "https://www.bon-bon.de/gutschein/la-victoria/";
-const SOURCES = ["modal-cta", "modal-25", "modal-50", "modal-75", "modal-100", "bar", "modal-view"];
-const LANGUAGES = ["de", "en", "es", "fr", "it"];
-const STATS_DAYS = 30;
+const COUNTER_API = "https://abacus.jasoncameron.dev";
+const NAMESPACE = "lavictoria-berlin-gutschein";
 
-/** Today's date in Berlin as YYYY-MM-DD (the en-CA locale formats exactly that way). */
+const CLICK_SOURCES = ["modal-cta", "modal-25", "modal-50", "modal-75", "modal-100", "bar"];
+const LANGUAGES = ["de", "en", "es", "fr", "it"];
+// Cloudflare allows 50 outgoing requests per request on the free plan; the stats page
+// reads 7 totals + 6 languages + 2 per day, so 14 days stay safely below that.
+const STATS_DAYS = 14;
+
+/** A date in Berlin as YYYYMMDD. */
 function berlinDay(date = new Date()) {
-  return new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Berlin" }).format(date);
+  return new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Berlin" })
+    .format(date)
+    .replaceAll("-", "");
 }
 
-/** @param {URLSearchParams} params */
-function pickLanguage(params) {
-  const lang = params.get("lang");
+/** @param {URL} url */
+function languageOf(url) {
+  const lang = url.searchParams.get("lang");
   return LANGUAGES.includes(lang) ? lang : "other";
 }
 
-/**
- * Adds one to each key. KV has no atomic increment, so two clicks in the same
- * instant can count as one — fine for a rough "how many people click" number.
- * @param {KVNamespace} kv
- * @param {string[]} keys
- */
-async function increment(kv, keys) {
-  await Promise.all(
-    keys.map(async (key) => {
-      const current = Number.parseInt((await kv.get(key)) ?? "0", 10) || 0;
-      await kv.put(key, String(current + 1));
-    }),
-  );
+/** @param {string} key */
+async function hit(key) {
+  await fetch(`${COUNTER_API}/hit/${NAMESPACE}/${key}`);
 }
 
-/** @param {any} context @param {string} source */
-function count(context, source) {
-  const kv = context.env.CLICKS;
-  if (!kv) return;
-  const lang = pickLanguage(new URL(context.request.url).searchParams);
-  const day = berlinDay();
-  // waitUntil: the visitor is redirected right away, the write finishes in the background
-  context.waitUntil(
-    increment(kv, [`total:${source}`, `day:${day}:${source}`, `lang:${lang}:${source}`]).catch(
-      () => {},
-    ),
-  );
+/** @param {string} key @returns {Promise<number>} 0 when the counter does not exist yet */
+async function read(key) {
+  try {
+    const response = await fetch(`${COUNTER_API}/get/${NAMESPACE}/${key}`);
+    if (!response.ok) return 0;
+    const { value } = await response.json();
+    return Number(value) || 0;
+  } catch {
+    return 0;
+  }
+}
+
+/** Counts in the background, so the visitor never waits for the counter service. */
+function count(context, keys) {
+  context.waitUntil(Promise.all(keys.map(hit)).catch(() => {}));
 }
 
 /** @param {any} context */
 function handleVoucher(context) {
-  const source = new URL(context.request.url).searchParams.get("src");
-  if (SOURCES.includes(source) && source !== "modal-view") count(context, source);
+  const url = new URL(context.request.url);
+  const source = url.searchParams.get("src");
+  if (CLICK_SOURCES.includes(source)) {
+    count(context, [
+      `total-${source}`,
+      `day-${berlinDay()}-clicks`,
+      `lang-${languageOf(url)}-clicks`,
+    ]);
+  }
 
   return new Response(null, {
     status: 302,
@@ -71,62 +81,53 @@ function handleVoucher(context) {
 
 /** @param {any} context */
 function handleSeen(context) {
-  if (context.request.method === "POST") count(context, "modal-view");
+  if (context.request.method === "POST") {
+    count(context, ["total-modal-view", `day-${berlinDay()}-views`]);
+  }
   return new Response(null, { status: 204, headers: { "Cache-Control": "no-store" } });
 }
 
-/** @param {string} value */
-function escapeHtml(value) {
-  return value.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+/** @param {number} part @param {number} whole */
+function percent(part, whole) {
+  return whole ? `${((part / whole) * 100).toFixed(1)} %` : "–";
 }
 
-/** @param {any} context */
-async function handleStats(context) {
-  const { env, request } = context;
-  const key = new URL(request.url).searchParams.get("key");
-  if (!env.STATS_KEY || key !== env.STATS_KEY) return new Response("Not found", { status: 404 });
-  if (!env.CLICKS) return new Response("KV binding CLICKS is missing", { status: 500 });
-
-  const read = async (k) => Number.parseInt((await env.CLICKS.get(k)) ?? "0", 10) || 0;
-
-  const totals = await Promise.all(SOURCES.map(async (s) => [s, await read(`total:${s}`)]));
-  const byLanguage = await Promise.all(
-    [...LANGUAGES, "other"].map(async (lang) => [
-      lang,
-      await Promise.all(SOURCES.map((s) => read(`lang:${lang}:${s}`))),
-    ]),
-  );
+async function handleStats() {
   const days = Array.from({ length: STATS_DAYS }, (_, i) =>
     berlinDay(new Date(Date.now() - i * 86_400_000)),
   );
-  const byDay = await Promise.all(
-    days.map(async (day) => [day, await Promise.all(SOURCES.map((s) => read(`day:${day}:${s}`)))]),
-  );
 
-  const countOf = (source) => totals.find(([s]) => s === source)[1];
-  const views = countOf("modal-view");
-  const barClicks = countOf("bar");
-  const modalClicks = totals
-    .filter(([s]) => s.startsWith("modal-") && s !== "modal-view")
-    .reduce((sum, [, n]) => sum + n, 0);
-  const rate = views ? `${((modalClicks / views) * 100).toFixed(1)} %` : "–";
+  const [sources, views, languages, perDay] = await Promise.all([
+    Promise.all(CLICK_SOURCES.map(async (s) => [s, await read(`total-${s}`)])),
+    read("total-modal-view"),
+    Promise.all([...LANGUAGES, "other"].map(async (l) => [l, await read(`lang-${l}-clicks`)])),
+    Promise.all(
+      days.map(async (d) => [d, await read(`day-${d}-clicks`), await read(`day-${d}-views`)]),
+    ),
+  ]);
 
-  const head = `<tr><th></th>${SOURCES.map((s) => `<th>${s}</th>`).join("")}</tr>`;
-  const row = (label, values) =>
-    `<tr><th>${escapeHtml(label)}</th>${values.map((n) => `<td>${n}</td>`).join("")}</tr>`;
+  const barClicks = sources.find(([s]) => s === "bar")[1];
+  const modalClicks = sources.filter(([s]) => s !== "bar").reduce((sum, [, n]) => sum + n, 0);
+  const formatDay = (d) => `${d.slice(6, 8)}.${d.slice(4, 6)}.`;
+  const rows = (pairs) => pairs.map(([label, n]) => `<tr><th>${label}</th><td>${n}</td></tr>`).join("");
 
   const html = `<!DOCTYPE html><html lang="de"><head><meta charset="utf-8">
 <meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Gutschein-Klicks</title>
-<style>body{font:15px/1.4 system-ui,sans-serif;margin:1.5rem;color:#1d1d1b}table{border-collapse:collapse;margin:0 0 2rem}
-th,td{border:1px solid #ddd;padding:.35rem .6rem;text-align:right}th:first-child{text-align:left}.big{font-size:1.6rem;font-weight:700}</style>
+<style>body{font:16px/1.45 system-ui,sans-serif;margin:1.25rem;color:#1d1d1b;max-width:32rem}
+h2{margin:1.6rem 0 .5rem;font-size:1.05rem}table{border-collapse:collapse;width:100%}
+th,td{border-bottom:1px solid #e5e5e5;padding:.4rem .3rem;text-align:right}th{text-align:left;font-weight:500}
+.big{font-size:2.2rem;font-weight:800;margin:.2rem 0}.muted{color:#666}</style>
 </head><body>
 <h1>Gutschein-Klicks</h1>
-<p class="big">${modalClicks + barClicks} Klicks gesamt</p>
-<p>Modal: ${views} Aufrufe, ${modalClicks} Klicks (${rate}) · Leiste unten: ${barClicks} Klicks</p>
-<h2>Gesamt</h2><table>${head}${row("gesamt", totals.map(([, n]) => n))}</table>
-<h2>Nach Sprache</h2><table>${head}${byLanguage.map(([l, v]) => row(l, v)).join("")}</table>
-<h2>Letzte ${STATS_DAYS} Tage</h2><table>${head}${byDay.map(([d, v]) => row(d, v)).join("")}</table>
+<p class="big">${modalClicks + barClicks}</p>
+<p>Klicks gesamt · Modal: ${modalClicks} von ${views} Aufrufen (${percent(modalClicks, views)}) · Leiste unten: ${barClicks}</p>
+<h2>Wo geklickt</h2><table>${rows(sources)}</table>
+<h2>Sprache der Seite</h2><table>${rows(languages)}</table>
+<h2>Letzte ${STATS_DAYS} Tage</h2>
+<table><tr><th>Tag</th><td>Klicks</td><td>Modal-Aufrufe</td></tr>
+${perDay.map(([d, c, v]) => `<tr><th>${formatDay(d)}</th><td>${c}</td><td>${v}</td></tr>`).join("")}</table>
+<p class="muted">Zählt seit dem 17.12.2026. Gleichzeitige Klicks können selten als einer zählen.</p>
 </body></html>`;
 
   return new Response(html, {
@@ -145,6 +146,6 @@ export function onRequest(context) {
 
   if (route === "gutschein") return handleVoucher(context);
   if (route === "seen") return handleSeen(context);
-  if (route === "stats") return handleStats(context);
+  if (route === "stats") return handleStats();
   return new Response("Not found", { status: 404 });
 }
