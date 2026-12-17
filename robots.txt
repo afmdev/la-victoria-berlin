@@ -1,6 +1,7 @@
 User-agent: *
 Allow: /
 Disallow: /go/
+Disallow: /gutschein/
 Content-Signal: search=yes, ai-input=yes, ai-train=yes
 
 Sitemap: https://www.lavictoria.berlin/sitemap.xml

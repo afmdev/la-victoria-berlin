@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Gutschein – La Victoria</title>
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon/favicon.svg" />
+    <!--
+      Hop page for the Christmas voucher links (scripts/xmas.js).
+      Scoby counts goals as visits to a page path, so a voucher click first lands
+      here: Scoby logs a visit to /gutschein/ (Scoby goal rule: /gutschein*), then
+      the visitor continues to /go/gutschein, which adds the click to the Cloudflare
+      counter and redirects to Bon-bon. Without JavaScript the meta refresh and the
+      link still get the visitor there.
+    -->
+    <meta http-equiv="refresh" content="3; url=/go/gutschein" />
+    <style>
+      html, body { height: 100%; margin: 0; }
+      body {
+        display: grid; place-items: center; text-align: center;
+        font: 600 1.15rem/1.4 system-ui, sans-serif; color: #1d1d1b; background: #ffcc00;
+      }
+      a { color: inherit; }
+      .dot { display: inline-block; animation: blink 1s infinite; }
+      @keyframes blink { 50% { opacity: 0.2; } }
+    </style>
+    <!-- Scoby Analytics — cookieless, hosted in Germany -->
+    <script>
+      (function () {
+        window.scoby = window.scoby || function () {
+          (window.scoby.q = window.scoby.q || []).push(arguments);
+        };
+        window.scoby('init', { autoLogging: true });
+      })();
+    </script>
+  </head>
+  <body>
+    <p>
+      <span id="text">Weiter zu Bon-bon</span><span class="dot">…</span><br />
+      <a id="link" href="/go/gutschein">Gutschein kaufen</a>
+    </p>
+    <script>
+      (function () {
+        var TEXT = {
+          de: ['Weiter zu Bon-bon', 'Gutschein kaufen'],
+          en: ['Taking you to Bon-bon', 'Buy a voucher'],
+          es: ['Te llevamos a Bon-bon', 'Comprar vale'],
+          fr: ['Direction Bon-bon', 'Acheter un bon'],
+          it: ['Ti portiamo su Bon-bon', 'Compra un buono']
+        };
+        var params = new URLSearchParams(location.search);
+        var lang = TEXT[params.get('lang')] ? params.get('lang') : 'de';
+        var target = '/go/gutschein?' + params.toString();
+
+        document.documentElement.lang = lang;
+        document.getElementById('text').textContent = TEXT[lang][0];
+        var link = document.getElementById('link');
+        link.textContent = TEXT[lang][1];
+        link.href = target;
+
+        var done = false;
+        function go() {
+          if (done) return;
+          done = true;
+          location.replace(target);
+        }
+        // load Scoby right away, give it a moment to log the visit, then continue
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://2xx3e.s3y.io';
+        s.onload = function () { setTimeout(go, 700); };
+        s.onerror = go; // blocked by an ad blocker: don't keep the visitor waiting
+        document.head.appendChild(s);
+        setTimeout(go, 2000); // safety net if Scoby is slow
+      })();
+    </script>
+  </body>
+</html>

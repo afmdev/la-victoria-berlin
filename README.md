@@ -58,8 +58,9 @@ Hosted on **Cloudflare Pages**; `git push` to `main` deploys. `_headers` sets th
 
 ## Voucher click counter
 
-The Christmas modal and bar (`scripts/xmas.js`) link to `/go/gutschein?src=…&lang=…`,
-which adds one to a counter and redirects to Bon-bon. The modal also sends one
+The Christmas modal and bar (`scripts/xmas.js`) link to `/gutschein/?src=…&lang=…`, a hop
+page that lets Scoby log a visit (Scoby goal rule `/gutschein*`) and then continues to
+`/go/gutschein`, which adds one to a counter and redirects to Bon-bon. The modal also sends one
 `POST /go/seen` when it opens, so clicks can be read as a rate. Only counters are
 stored — no IP, user agent or cookie.
 

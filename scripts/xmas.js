@@ -19,10 +19,11 @@
   };
   var lang = (document.documentElement.lang || 'de').slice(0, 2).toLowerCase();
 
-  // Voucher links go through /go/gutschein (functions/go/[[path]].js): it counts the
-  // click anonymously (no cookies, nothing per person) and redirects to Bon-bon.
+  // Voucher links go through /gutschein/ (logs a visit for the Scoby goal), which
+  // continues to /go/gutschein (functions/go/[[path]].js): that counts the click
+  // anonymously in Cloudflare KV and redirects to Bon-bon. No cookies, nothing per person.
   function voucherLink(source) {
-    return '/go/gutschein?src=' + source + '&amp;lang=' + lang;
+    return '/gutschein/?src=' + source + '&amp;lang=' + lang;
   }
   var t = TEXT[lang] || TEXT.de;
   var CLOSE_ICON =
