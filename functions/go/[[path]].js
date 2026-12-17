@@ -147,5 +147,14 @@ export function onRequest(context) {
   if (route === "gutschein") return handleVoucher(context);
   if (route === "seen") return handleSeen(context);
   if (route === "stats") return handleStats();
+  if (route === "debug-counter") {
+    return (async () => {
+      const out = [];
+      for (const u of [`${COUNTER_API}/hit/${NAMESPACE}/debug-test`, `${COUNTER_API}/get/${NAMESPACE}/debug-test`, `${COUNTER_API}/get/${NAMESPACE}/total-modal-view`]) {
+        try { const r = await fetch(u); out.push(`${r.status} ${u} ${(await r.text()).slice(0, 200)}`); } catch (e) { out.push(`ERR ${u} ${e}`); }
+      }
+      return new Response(out.join("\n"), { headers: { "Cache-Control": "no-store" } });
+    })();
+  }
   return new Response("Not found", { status: 404 });
 }
