@@ -2,12 +2,14 @@
 //
 //   GET  /go/gutschein?src=modal-50&lang=de  → counts the click, 302 to Bon-bon
 //   POST /go/seen?lang=de                    → counts one modal impression (204)
-//   GET  /go/stats                           → totals, by language and the last 14 days
+//   GET  /go/stats                           → totals per link
 //
 // Counters live in Abacus (abacus.jasoncameron.dev), a free counting service that needs
 // no account or configuration. Only this server talks to it — the visitor's browser
 // never does — and only a counter name is sent: no IP, no user agent, no cookies.
 // If Abacus is down the visitor is still redirected; the click is simply not counted.
+// Abacus rate-limits per IP (and Cloudflare shares egress IPs), so each event is a
+// single counter hit, retried once on 429, and the stats page reads only 7 counters.
 //
 // The numbers are not secret (this repository is public), so /go/stats is open but
 // kept out of search engines (noindex + robots.txt).
@@ -17,27 +19,17 @@ const COUNTER_API = "https://abacus.jasoncameron.dev";
 const NAMESPACE = "lavictoria-berlin-gutschein";
 
 const CLICK_SOURCES = ["modal-cta", "modal-25", "modal-50", "modal-75", "modal-100", "bar"];
-const LANGUAGES = ["de", "en", "es", "fr", "it"];
-// Cloudflare allows 50 outgoing requests per request on the free plan; the stats page
-// reads 7 totals + 6 languages + 2 per day, so 14 days stay safely below that.
-const STATS_DAYS = 14;
+const RETRY_LIMIT_MS = 20_000; // waitUntil work must finish within 30 s
 
-/** A date in Berlin as YYYYMMDD. */
-function berlinDay(date = new Date()) {
-  return new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Berlin" })
-    .format(date)
-    .replaceAll("-", "");
-}
-
-/** @param {URL} url */
-function languageOf(url) {
-  const lang = url.searchParams.get("lang");
-  return LANGUAGES.includes(lang) ? lang : "other";
-}
-
-/** @param {string} key */
+/** Adds one to a counter; on "429 Too many requests" waits as told and tries once more. */
 async function hit(key) {
-  await fetch(`${COUNTER_API}/hit/${NAMESPACE}/${key}`);
+  const url = `${COUNTER_API}/hit/${NAMESPACE}/${key}`;
+  const response = await fetch(url);
+  if (response.status !== 429) return;
+  const { error = "" } = await response.json().catch(() => ({}));
+  const seconds = Number.parseFloat(error.match(/([\d.]+)s/)?.[1] ?? "10");
+  await new Promise((resolve) => setTimeout(resolve, Math.min(seconds * 1000 + 250, RETRY_LIMIT_MS)));
+  await fetch(url);
 }
 
 /** @param {string} key @returns {Promise<number>} 0 when the counter does not exist yet */
@@ -53,21 +45,14 @@ async function read(key) {
 }
 
 /** Counts in the background, so the visitor never waits for the counter service. */
-function count(context, keys) {
-  context.waitUntil(Promise.all(keys.map(hit)).catch(() => {}));
+function count(context, key) {
+  context.waitUntil(hit(key).catch(() => {}));
 }
 
 /** @param {any} context */
 function handleVoucher(context) {
-  const url = new URL(context.request.url);
-  const source = url.searchParams.get("src");
-  if (CLICK_SOURCES.includes(source)) {
-    count(context, [
-      `total-${source}`,
-      `day-${berlinDay()}-clicks`,
-      `lang-${languageOf(url)}-clicks`,
-    ]);
-  }
+  const source = new URL(context.request.url).searchParams.get("src");
+  if (CLICK_SOURCES.includes(source)) count(context, `total-${source}`);
 
   return new Response(null, {
     status: 302,
@@ -82,7 +67,7 @@ function handleVoucher(context) {
 /** @param {any} context */
 function handleSeen(context) {
   if (context.request.method === "POST") {
-    count(context, ["total-modal-view", `day-${berlinDay()}-views`]);
+    count(context, "total-modal-view");
   }
   return new Response(null, { status: 204, headers: { "Cache-Control": "no-store" } });
 }
@@ -93,22 +78,13 @@ function percent(part, whole) {
 }
 
 async function handleStats() {
-  const days = Array.from({ length: STATS_DAYS }, (_, i) =>
-    berlinDay(new Date(Date.now() - i * 86_400_000)),
-  );
-
-  const [sources, views, languages, perDay] = await Promise.all([
+  const [sources, views] = await Promise.all([
     Promise.all(CLICK_SOURCES.map(async (s) => [s, await read(`total-${s}`)])),
     read("total-modal-view"),
-    Promise.all([...LANGUAGES, "other"].map(async (l) => [l, await read(`lang-${l}-clicks`)])),
-    Promise.all(
-      days.map(async (d) => [d, await read(`day-${d}-clicks`), await read(`day-${d}-views`)]),
-    ),
   ]);
 
   const barClicks = sources.find(([s]) => s === "bar")[1];
   const modalClicks = sources.filter(([s]) => s !== "bar").reduce((sum, [, n]) => sum + n, 0);
-  const formatDay = (d) => `${d.slice(6, 8)}.${d.slice(4, 6)}.`;
   const rows = (pairs) => pairs.map(([label, n]) => `<tr><th>${label}</th><td>${n}</td></tr>`).join("");
 
   const html = `<!DOCTYPE html><html lang="de"><head><meta charset="utf-8">
@@ -123,10 +99,6 @@ th,td{border-bottom:1px solid #e5e5e5;padding:.4rem .3rem;text-align:right}th{te
 <p class="big">${modalClicks + barClicks}</p>
 <p>Klicks gesamt · Modal: ${modalClicks} von ${views} Aufrufen (${percent(modalClicks, views)}) · Leiste unten: ${barClicks}</p>
 <h2>Wo geklickt</h2><table>${rows(sources)}</table>
-<h2>Sprache der Seite</h2><table>${rows(languages)}</table>
-<h2>Letzte ${STATS_DAYS} Tage</h2>
-<table><tr><th>Tag</th><td>Klicks</td><td>Modal-Aufrufe</td></tr>
-${perDay.map(([d, c, v]) => `<tr><th>${formatDay(d)}</th><td>${c}</td><td>${v}</td></tr>`).join("")}</table>
 <p class="muted">Zählt seit dem 17.12.2026. Gleichzeitige Klicks können selten als einer zählen.</p>
 </body></html>`;
 
@@ -147,14 +119,5 @@ export function onRequest(context) {
   if (route === "gutschein") return handleVoucher(context);
   if (route === "seen") return handleSeen(context);
   if (route === "stats") return handleStats();
-  if (route === "debug-counter") {
-    return (async () => {
-      const out = [];
-      for (const u of [`${COUNTER_API}/hit/${NAMESPACE}/debug-test`, `${COUNTER_API}/get/${NAMESPACE}/debug-test`, `${COUNTER_API}/get/${NAMESPACE}/total-modal-view`]) {
-        try { const r = await fetch(u); out.push(`${r.status} ${u} ${(await r.text()).slice(0, 200)}`); } catch (e) { out.push(`ERR ${u} ${e}`); }
-      }
-      return new Response(out.join("\n"), { headers: { "Cache-Control": "no-store" } });
-    })();
-  }
   return new Response("Not found", { status: 404 });
 }
