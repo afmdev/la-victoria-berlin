@@ -13,11 +13,30 @@
 const VOUCHER_URL = "https://www.bon-bon.de/gutschein/la-victoria/";
 const SOURCES = ["modal-cta", "modal-25", "modal-50", "modal-75", "modal-100", "bar", "modal-view"];
 const LANGUAGES = ["de", "en", "es", "fr", "it"];
-const STATS_DAYS = 30;
+// The Christmas campaign: the counter went live on 17 Dec, and scripts/xmas.js switches
+// the modal and bar off on 7 Jan (after Heilige Drei Könige, 6 Jan).
+const CAMPAIGN_FIRST_DAY = "2026-12-17";
+const CAMPAIGN_LAST_DAY = "2027-01-06";
 
 /** Today's date in Berlin as YYYY-MM-DD (the en-CA locale formats exactly that way). */
 function berlinDay(date = new Date()) {
   return new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Berlin" }).format(date);
+}
+
+/**
+ * Campaign days up to today (or the last campaign day), newest first, as YYYY-MM-DD.
+ * Day strings are compared and stepped in UTC, which is safe for plain calendar dates.
+ */
+function campaignDaysSoFar() {
+  const today = berlinDay();
+  const last = today < CAMPAIGN_LAST_DAY ? today : CAMPAIGN_LAST_DAY;
+  const days = [];
+  for (let d = new Date(`${CAMPAIGN_FIRST_DAY}T12:00:00Z`); ; d.setUTCDate(d.getUTCDate() + 1)) {
+    const day = d.toISOString().slice(0, 10);
+    if (day > last) break;
+    days.push(day);
+  }
+  return days.reverse();
 }
 
 /** @param {URLSearchParams} params */
@@ -97,9 +116,7 @@ async function handleStats(context) {
       await Promise.all(SOURCES.map((s) => read(`lang:${lang}:${s}`))),
     ]),
   );
-  const days = Array.from({ length: STATS_DAYS }, (_, i) =>
-    berlinDay(new Date(Date.now() - i * 86_400_000)),
-  );
+  const days = campaignDaysSoFar();
   const byDay = await Promise.all(
     days.map(async (day) => [day, await Promise.all(SOURCES.map((s) => read(`day:${day}:${s}`)))]),
   );
@@ -127,7 +144,7 @@ th,td{border:1px solid #ddd;padding:.35rem .6rem;text-align:right}th:first-child
 <p>Modal: ${views} Aufrufe, ${modalClicks} Klicks (${rate}) · Leiste unten: ${barClicks} Klicks</p>
 <h2>Gesamt</h2><table>${head}${row("gesamt", totals.map(([, n]) => n))}</table>
 <h2>Nach Sprache</h2><table>${head}${byLanguage.map(([l, v]) => row(l, v)).join("")}</table>
-<h2>Letzte ${STATS_DAYS} Tage</h2><table>${head}${byDay.map(([d, v]) => row(d, v)).join("")}</table>
+<h2>Pro Tag (Kampagne 17.12. – 06.01.)</h2><table>${head}${byDay.map(([d, v]) => row(d, v)).join("")}</table>
 </body></html>`;
 
   return new Response(html, {
