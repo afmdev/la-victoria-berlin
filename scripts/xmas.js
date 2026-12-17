@@ -7,7 +7,6 @@
   var END = new Date('2027-01-07T00:00:00+01:00');
   if (Date.now() >= END.getTime()) return;
 
-  var VOUCHER_URL = 'https://www.bon-bon.de/gutschein/la-victoria/';
   var CSS_URL = '/styles/xmas.css?v=11';
   var BAR_CLOSED_KEY = 'lv_xmas_bar_closed';
 
@@ -19,6 +18,12 @@
     it: { lead: 'Cerchi un regalo di Natale?', strong: 'Regala La Victoria.', cta: 'Compra un buono', close: 'Chiudi' },
   };
   var lang = (document.documentElement.lang || 'de').slice(0, 2).toLowerCase();
+
+  // Voucher links go through /go/gutschein (functions/go/[[path]].js): it counts the
+  // click anonymously (no cookies, nothing per person) and redirects to Bon-bon.
+  function voucherLink(source) {
+    return '/go/gutschein?src=' + source + '&amp;lang=' + lang;
+  }
   var t = TEXT[lang] || TEXT.de;
   var CLOSE_ICON =
     '<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M1 1l12 12M13 1L1 13" stroke="currentColor" stroke-width="2"/></svg>';
@@ -205,7 +210,7 @@
     dialog.setAttribute('aria-labelledby', 'xm-title');
     var countdown = countdownLabel();
     var amountLinks = AMOUNTS.map(function (amount) {
-      return '<li><a href="' + VOUCHER_URL + '" target="_blank" rel="nofollow noopener">' + amount + ' €</a></li>';
+      return '<li><a href="' + voucherLink('modal-' + amount) + '" target="_blank" rel="nofollow noopener">' + amount + ' €</a></li>';
     }).join('');
     dialog.innerHTML =
       '<div class="xm-scene">' +
@@ -224,7 +229,7 @@
         '<h2 class="xm-title" id="xm-title" tabindex="-1" autofocus>' + m.title + '</h2>' +
         '<p class="xm-copy">' + m.copy + '</p>' +
         '<ul class="xm-amounts" aria-label="' + m.amounts + '">' + amountLinks + '</ul>' +
-        '<a class="xm-cta" href="' + VOUCHER_URL + '" target="_blank" rel="nofollow noopener">' + t.cta + '</a>' +
+        '<a class="xm-cta" href="' + voucherLink('modal-cta') + '" target="_blank" rel="nofollow noopener">' + t.cta + '</a>' +
         '<button type="button" class="xm-later">' + m.later + '</button>' +
       '</div>' +
       '<button type="button" class="xm-close" aria-label="' + t.close + '">' + CLOSE_ICON + '</button>';
@@ -239,6 +244,8 @@
     });
     document.body.appendChild(dialog);
     dialog.showModal();
+    // one anonymous impression, so clicks can be read as a rate
+    if (navigator.sendBeacon) navigator.sendBeacon('/go/seen?lang=' + lang);
   }
 
   // ── 4) Gift-voucher bar ─────────────────────────────────────────
@@ -253,7 +260,7 @@
     bar.innerHTML =
       '<span class="xmas-icon" aria-hidden="true">🎁</span>' +
       '<span class="xmas-text"><span class="xmas-lead">' + t.lead + '</span><strong>' + t.strong + '</strong></span>' +
-      '<a href="' + VOUCHER_URL + '" target="_blank" rel="nofollow noopener">' + t.cta + '</a>' +
+      '<a href="' + voucherLink('bar') + '" target="_blank" rel="nofollow noopener">' + t.cta + '</a>' +
       '<button type="button" aria-label="' + t.close + '">' + CLOSE_ICON + '</button>';
     bar.querySelector('button').addEventListener('click', function () {
       bar.hidden = true;

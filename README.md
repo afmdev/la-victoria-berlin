@@ -20,7 +20,8 @@ A static, multi-page marketing site in five languages (DE · EN · ES · FR · I
 
 ```
 functions/index.js      # "/" → 302 to /de/, /en/, … by Accept-Language (production)
-_routes.json            # limits the Function to "/" only (everything else stays static)
+functions/go/[[path]].js # /go/gutschein (counts a voucher click, 302 to Bon-bon), /go/seen, /go/stats
+_routes.json            # limits Functions to "/" and "/go/*" (everything else stays static)
 index.html              # client-side fallback of the same redirect for local static servers
 <de|en|es|fr|it>/       # one folder per language: index.html + menu.html + sitemap.xml
 impressum.html          # legal pages (German only)
@@ -54,3 +55,19 @@ python3 scripts/tools/inline-css.py
 Hosted on **Cloudflare Pages**; `git push` to `main` deploys. `_headers` sets the cache policy (long TTL for `/assets/*`, `/styles/*` and `/scripts/*`, 7 days for images), `_redirects` handles the rest. The apex domain redirects to `www`.
 
 `scripts/nav.js` and the footer scripts are referenced with a `?v=N` query string — bump it when you change them so returning visitors get the new file.
+
+## Voucher click counter
+
+The Christmas modal and bar (`scripts/xmas.js`) link to `/go/gutschein?src=…&lang=…`,
+which adds one to a counter and redirects to Bon-bon. The modal also sends one
+`POST /go/seen` when it opens, so clicks can be read as a rate. Only counters are
+stored — no IP, user agent or cookie.
+
+One-time setup in the Cloudflare dashboard (Workers & Pages → this project → Settings):
+
+1. **Bindings → Add → KV namespace**: variable name `CLICKS`, a new namespace (e.g. `lv-clicks`).
+2. **Variables and Secrets → Add**: `STATS_KEY` (type *Secret*), any long random string.
+3. Redeploy (or push any commit).
+
+Numbers: `https://www.lavictoria.berlin/go/stats?key=<STATS_KEY>`. Without `CLICKS` the
+links still redirect, they just are not counted.
